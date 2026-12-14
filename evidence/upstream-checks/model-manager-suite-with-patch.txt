@@ -1,0 +1,170 @@
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [  5%]
+........................................................................ [ 11%]
+........................................................................ [ 17%]
+........................................................................ [ 23%]
+........................................................................ [ 29%]
+........................................................................ [ 35%]
+........................................................................ [ 41%]
+....FFF................................................................. [ 47%]
+........................................................................ [ 53%]
+........................................................................ [ 59%]
+........................................................................ [ 65%]
+........................................................................ [ 71%]
+........................................................................ [ 77%]
+........................................................................ [ 83%]
+........................................................................ [ 89%]
+........................................................................ [ 95%]
+.................................................                        [100%]
+=================================== FAILURES ===================================
+_ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-3] _
+[gw0] darwin -- Python 3.13.4 <venv>/bin/python
+
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11bed9040>
+fmt = 'WEBP', orientation = 3
+
+    @pytest.mark.parametrize("orientation", [3, 6, 8])
+    @pytest.mark.parametrize("fmt", sorted(_ORIENTED_FORMATS))
+    def test_decoded_pixels_equal_cv2_imdecode(self, fmt, orientation):
+        pytest.importorskip("imagecodecs")
+        cv2 = pytest.importorskip("cv2")
+        data = _encode_with_orientation(fmt, orientation)
+        expected = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR)
+        result = make_decoder("imagecodecs")(data)
+        if fmt == "JPEG":
+            _assert_close(result, expected)
+        else:
+>           np.testing.assert_array_equal(result, expected)
+E           AssertionError: 
+E           Arrays are not equal
+E           
+E           Mismatched elements: 2304 / 4608 (50%)
+E           Max absolute difference among violations: 1
+E           Max relative difference among violations: 0.00392157
+E            ACTUAL: array([[[  0,   0, 255],
+E                   [  0,   0, 255],
+E                   [  0,   0, 255],...
+E            DESIRED: array([[[  0, 255, 255],
+E                   [  0, 255, 255],
+E                   [  0, 255, 255],...
+
+tests/unit_tests/backends/test_decode.py:354: AssertionError
+_ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-6] _
+[gw0] darwin -- Python 3.13.4 <venv>/bin/python
+
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11bed94f0>
+fmt = 'WEBP', orientation = 6
+
+    @pytest.mark.parametrize("orientation", [3, 6, 8])
+    @pytest.mark.parametrize("fmt", sorted(_ORIENTED_FORMATS))
+    def test_decoded_pixels_equal_cv2_imdecode(self, fmt, orientation):
+        pytest.importorskip("imagecodecs")
+        cv2 = pytest.importorskip("cv2")
+        data = _encode_with_orientation(fmt, orientation)
+        expected = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR)
+        result = make_decoder("imagecodecs")(data)
+        if fmt == "JPEG":
+            _assert_close(result, expected)
+        else:
+>           np.testing.assert_array_equal(result, expected)
+E           AssertionError: 
+E           Arrays are not equal
+E           
+E           (shapes (32, 48, 3), (48, 32, 3) mismatch)
+E            ACTUAL: array([[[  0,   0, 255],
+E                   [  0,   0, 255],
+E                   [  0,   0, 255],...
+E            DESIRED: array([[[255,   0,   0],
+E                   [255,   0,   0],
+E                   [255,   0,   0],...
+
+tests/unit_tests/backends/test_decode.py:354: AssertionError
+_ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-8] _
+[gw0] darwin -- Python 3.13.4 <venv>/bin/python
+
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11bf37070>
+fmt = 'WEBP', orientation = 8
+
+    @pytest.mark.parametrize("orientation", [3, 6, 8])
+    @pytest.mark.parametrize("fmt", sorted(_ORIENTED_FORMATS))
+    def test_decoded_pixels_equal_cv2_imdecode(self, fmt, orientation):
+        pytest.importorskip("imagecodecs")
+        cv2 = pytest.importorskip("cv2")
+        data = _encode_with_orientation(fmt, orientation)
+        expected = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR)
+        result = make_decoder("imagecodecs")(data)
+        if fmt == "JPEG":
+            _assert_close(result, expected)
+        else:
+>           np.testing.assert_array_equal(result, expected)
+E           AssertionError: 
+E           Arrays are not equal
+E           
+E           (shapes (32, 48, 3), (48, 32, 3) mismatch)
+E            ACTUAL: array([[[  0,   0, 255],
+E                   [  0,   0, 255],
+E                   [  0,   0, 255],...
+E            DESIRED: array([[[  0, 255,   0],
+E                   [  0, 255,   0],
+E                   [  0, 255,   0],...
+
+tests/unit_tests/backends/test_decode.py:354: AssertionError
+=========================== short test summary info ============================
+FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-3]
+FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-6]
+FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-8]
+3 failed, 1198 passed in 13.45s

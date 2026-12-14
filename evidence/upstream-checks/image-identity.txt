@@ -1,0 +1,11 @@
+# sha256 of model_manager.py
+image roboflow/inference-server-experimental:cpu-0.4.4-1.10.1:
+f66041f9c69850bd67f6d45222bf53113c9558ea40fb48aa147120264de6eef6  /app/inference_model_manager/inference_model_manager/model_manager.py
+roboflow/inference at e81e9ea:
+f66041f9c69850bd67f6d45222bf53113c9558ea40fb48aa147120264de6eef6  -
+
+# image environment
+nproc: 8
+ldd (Debian GLIBC 2.36-9+deb12u14) 2.36
+no MALLOC_* or LD_PRELOAD variable
+image id: sha256:1d2291e4d65f01dcb3bd6df206597afc56c985788f1555dba3ea6c000a2e42ae  arch: arm64

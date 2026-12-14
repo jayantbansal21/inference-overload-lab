@@ -1,0 +1,1315 @@
+{
+  "name": "cancel_queued",
+  "passed": true,
+  "env": {
+    "MAX_CONCURRENT_INFERENCE_REQUESTS": "2",
+    "CONCURRENT_INFERENCE_REQUESTS_QUEUE_TIMEOUT": "30"
+  },
+  "checks": [
+    {
+      "name": "gauges_return_to_zero",
+      "outcome": "pass",
+      "evidence": "both gauges read 0 on 19 points"
+    },
+    {
+      "name": "slot_released",
+      "outcome": "pass",
+      "evidence": "probe after the cancels: 200 in 0.39s"
+    },
+    {
+      "name": "container_alive",
+      "outcome": "pass",
+      "evidence": "the container runs at the end"
+    }
+  ],
+  "notes": [
+    "19 of 20 clients left the queue; 20 requests acquired a slot and 0 counted as cancelled, so 19 ran the model for a gone client (documented: a disconnect while queued is not detected)",
+    "container memory at end: 1712 MB"
+  ],
+  "latency": {
+    "yolov8x-640 | 200": {
+      "count": 2,
+      "p50_s": 0.39024895802140236,
+      "p95_s": 0.4487746669910848,
+      "max_s": 0.4487746669910848
+    },
+    "yolov8x-640 | cancelled": {
+      "count": 19,
+      "p50_s": 0.5066914999624714,
+      "p95_s": 0.5067402080167085,
+      "max_s": 0.5067455830285326
+    }
+  },
+  "records": [
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 2.977,
+      "status": 200,
+      "error": null,
+      "error_code": null,
+      "cold_start": false
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.034,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 2.528,
+      "ended": 3.035,
+      "status": null,
+      "error": "cancelled",
+      "error_code": null,
+      "cold_start": null
+    },
+    {
+      "model": "yolov8x-640",
+      "started": 23.048,
+      "ended": 23.439,
+      "status": 200,
+      "error": null,
+      "error_code": null,
+      "cold_start": false
+    }
+  ],
+  "points": [
+    {
+      "t": 2.527,
+      "values": {
+        "inference_requests_in_flight": 1.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1304342528.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 2.804,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 18.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1339604992.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 3.068,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 17.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1339604992.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 3.344,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 17.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1339604992.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 3.614,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 16.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 3.875,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 15.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 4.139,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 15.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 4.403,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 14.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 4.665,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 13.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 4.929,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 13.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 5.191,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 12.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 5.456,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 11.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 5.721,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 11.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 5.987,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 10.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 6.252,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 9.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 6.516,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 9.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 6.775,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 8.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 7.038,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 7.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 7.303,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 7.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 7.57,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 6.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 7.845,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 6.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 8.119,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 5.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 8.387,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 5.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 8.655,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 4.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 8.92,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 4.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 9.181,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 3.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 9.443,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 3.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 9.71,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 2.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 9.972,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 1.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 10.235,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 1.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 10.499,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 10.762,
+      "values": {
+        "inference_requests_in_flight": 2.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 11.024,
+      "values": {
+        "inference_requests_in_flight": 1.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 11.285,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 11.55,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 11.825,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 12.095,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 12.359,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 12.625,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 12.897,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 13.17,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 13.439,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 13.701,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 13.974,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 14.247,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 14.515,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 14.785,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 15.058,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 15.33,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 15.605,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 15.876,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 16.148,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 16.414,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 16.686,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 16.953,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 17.224,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 17.494,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 17.77,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 18.039,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 18.304,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 18.575,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 18.843,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 19.111,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 19.381,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 19.647,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 19.916,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 20.183,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 20.457,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 20.729,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 21.003,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 21.269,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 21.538,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 21.807,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 22.08,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 22.351,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 22.619,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    },
+    {
+      "t": 22.892,
+      "values": {
+        "inference_requests_in_flight": 0.0,
+        "inference_requests_queued": 0.0,
+        "inference_requests_rejected_total": 0.0,
+        "process_resident_memory_bytes": 1342398464.0
+      },
+      "loaded_models": [
+        "yolov8x-640"
+      ],
+      "ready": true,
+      "memory_mb": null
+    }
+  ],
+  "memory": []
+}

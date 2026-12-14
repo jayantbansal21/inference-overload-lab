@@ -1,0 +1,104 @@
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+_ TestCapacityChurn.test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim _
+
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x11d8bda30>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10b5e0e90>
+
+    def test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim(
+        self, monkeypatch
+    ):
+        # A load evicts "a". While it builds, "a" is requested again and loads
+        # too: the in-progress load holds no slot, so the second load evicts
+        # nothing. When the first load registers, every other resident has a
+        # request in flight, so its post-load pass cannot trim. Nothing else
+        # trims, so the cap stays exceeded after the requests end.
+        import inference_model_manager.configuration as cfg
+    
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
+        mm = ModelManager()
+        backends: dict = {}
+        _patch_create_backend(mm, backends)
+        mm.load("a", api_key="")
+        mm.load("b", api_key="")
+        backends["a"].last_used_ts = 1.0
+        backends["b"].last_used_ts = 2.0
+        busy = contextlib.ExitStack()
+        fake_create = mm._create_backend
+    
+        def create_while_a_reloads(model_id, api_key, backend, **kwargs):
+            if model_id == "c":
+                mm.load("a", api_key="")
+                busy.enter_context(mm._pending_request("a"))
+                busy.enter_context(mm._pending_request("b"))
+            return fake_create(model_id, api_key, backend, **kwargs)
+    
+        mm._create_backend = create_while_a_reloads
+        try:
+            mm.load("c", api_key="")
+            assert set(mm.loaded_models) == {"a", "b", "c"}
+            busy.close()
+            _wait_until(lambda: len(mm) <= 2)
+            after = set(mm.loaded_models)
+        finally:
+            busy.close()
+            mm.shutdown()
+    
+>       assert len(after) == 2
+E       AssertionError: assert 3 == 2
+E        +  where 3 = len({'a', 'b', 'c'})
+
+tests/unit_tests/test_model_manager.py:2694: AssertionError
+__ TestCapacityChurn.test_deferred_trim_waits_while_every_resident_stays_busy __
+
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x11d80e9c0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11d940b00>
+
+    def test_deferred_trim_waits_while_every_resident_stays_busy(self, monkeypatch):
+        import inference_model_manager.configuration as cfg
+    
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
+        mm = ModelManager()
+        backends: dict = {}
+        _patch_create_backend(mm, backends)
+        mm.load("a", api_key="")
+        mm.load("b", api_key="")
+        backends["a"].last_used_ts = 1.0
+        backends["b"].last_used_ts = 2.0
+        first_a, rest = contextlib.ExitStack(), contextlib.ExitStack()
+        fake_create = mm._create_backend
+    
+        def create_while_a_reloads(model_id, api_key, backend, **kwargs):
+            if model_id == "c":
+                mm.load("a", api_key="")
+                first_a.enter_context(mm._pending_request("a"))
+                rest.enter_context(mm._pending_request("a"))
+                rest.enter_context(mm._pending_request("b"))
+            return fake_create(model_id, api_key, backend, **kwargs)
+    
+        mm._create_backend = create_while_a_reloads
+        try:
+            mm.load("c", api_key="")
+            first_a.close()
+>           _wait_until(lambda: mm._deferred_trim_for == "c")
+
+tests/unit_tests/test_model_manager.py:2723: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/unit_tests/test_model_manager.py:2476: in _wait_until
+    while not condition() and time.monotonic() < deadline:
+              ^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+>   _wait_until(lambda: mm._deferred_trim_for == "c")
+                        ^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'ModelManager' object has no attribute '_deferred_trim_for'
+
+tests/unit_tests/test_model_manager.py:2723: AttributeError
+=========================== short test summary info ============================
+FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim
+FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_deferred_trim_waits_while_every_resident_stays_busy
+2 failed, 166 deselected in 3.08s

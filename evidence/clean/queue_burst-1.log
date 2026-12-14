@@ -1,0 +1,209 @@
+=== container with {'ENABLE_CONTROL_PLANE_ROUTES': 'true', 'ENABLE_PROMETHEUS': 'true', 'LOG_LEVEL': 'INFO', 'MAX_CONCURRENT_INFERENCE_REQUESTS': '2', 'CONCURRENT_INFERENCE_REQUESTS_QUEUE_TIMEOUT': '2'} ===
+2026-12-14T11:13:52.057373333Z INFO:     192.168.65.1:30560 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:54.030488834Z INFO:     192.168.65.1:50652 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:54.035306167Z INFO:     192.168.65.1:50652 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:54.045834792Z INFO:     192.168.65.1:50652 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:54.047161542Z INFO:     192.168.65.1:50652 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:54.065329126Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:54.077387667Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:54.087992292Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:54.344112001Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:54.347602167Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:54.349443209Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:54.401775667Z INFO:     192.168.65.1:50652 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:54.539452626Z INFO:     192.168.65.1:40226 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:54.607589876Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:54.613607042Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:54.617635667Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:54.672818626Z INFO:     192.168.65.1:50325 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:54.798668543Z INFO:     192.168.65.1:25727 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:54.872910126Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:54.876254001Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:54.877942334Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:54.923459293Z INFO:     192.168.65.1:61717 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:55.047318501Z INFO:     192.168.65.1:41703 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:55.134489251Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:55.138449876Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:55.141443959Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:55.182479668Z INFO:     192.168.65.1:46057 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:55.302742918Z INFO:     192.168.65.1:54100 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:55.396655501Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:55.400589126Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:55.403639335Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:55.449834585Z INFO:     192.168.65.1:27492 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:55.607824543Z INFO:     192.168.65.1:24881 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:55.658468543Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:55.661636210Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:55.663166126Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:55.733690585Z INFO:     192.168.65.1:60397 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:55.856678085Z INFO:     192.168.65.1:28985 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:55.917544793Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:55.920904626Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:55.922901085Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:55.997823626Z INFO:     192.168.65.1:27936 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:56.073313377Z INFO:     192.168.65.1:22776 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.073638168Z INFO:     192.168.65.1:21556 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.073639293Z INFO:     192.168.65.1:53937 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.073721168Z INFO:     192.168.65.1:27775 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.077150585Z INFO:     192.168.65.1:19420 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.077218293Z INFO:     192.168.65.1:38729 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.077348793Z INFO:     192.168.65.1:43401 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.080576793Z INFO:     192.168.65.1:40814 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.080664752Z INFO:     192.168.65.1:59922 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.081510293Z INFO:     192.168.65.1:27494 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.081949960Z INFO:     192.168.65.1:27563 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.086143668Z INFO:     192.168.65.1:64191 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.086192335Z INFO:     192.168.65.1:61418 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.086273335Z INFO:     192.168.65.1:52686 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.086409418Z INFO:     192.168.65.1:35973 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.086548585Z INFO:     192.168.65.1:63167 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.086639002Z INFO:     192.168.65.1:21491 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.086734168Z INFO:     192.168.65.1:47299 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.087123835Z INFO:     192.168.65.1:48304 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.087124918Z INFO:     192.168.65.1:35712 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.087125627Z INFO:     192.168.65.1:65212 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.087126335Z INFO:     192.168.65.1:35595 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.088258918Z INFO:     192.168.65.1:65070 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.088305085Z INFO:     192.168.65.1:46904 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.089440335Z INFO:     192.168.65.1:64030 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 503 Service Unavailable
+2026-12-14T11:13:56.122789377Z INFO:     192.168.65.1:55732 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:56.176832377Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:56.181447627Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:56.183644543Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:56.243788043Z INFO:     192.168.65.1:42698 - "POST /v2/models/infer?model_id=yolov8m-640 HTTP/1.1" 200 OK
+2026-12-14T11:13:56.443988835Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:56.448659043Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:56.452184002Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:56.712828918Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:56.717390752Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:56.721100752Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:56.983162502Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:56.988554502Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:56.991777960Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:57.253271669Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:57.258960960Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:57.262730002Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:57.523780002Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:57.528893211Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:57.532696461Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:57.794862044Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:57.800242086Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:57.803817169Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:58.065131752Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:58.070071961Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:58.072669586Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:58.333552044Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:58.341749086Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:58.347972336Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:58.604555503Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:58.608189961Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:58.610188419Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:58.871429961Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:58.876952420Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:58.880382545Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:59.142351295Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:59.147818878Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:59.150986170Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:59.412656211Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:59.419942461Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:59.424364128Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:59.686721045Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:59.692450253Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:59.695640212Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:59.955985587Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:13:59.960562878Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:13:59.963853295Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:00.225969045Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:00.231430170Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:00.235638170Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:00.498703837Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:00.506490545Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:00.514093337Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:00.776258045Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:00.783370379Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:00.788663587Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:01.051721212Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:01.057236046Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:01.060758629Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:01.322294129Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:01.328396796Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:01.332174796Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:01.594670004Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:01.602835504Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:01.607187087Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:01.869990963Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:01.877547504Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:01.883773171Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:02.149253796Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:02.158187338Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:02.162246588Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:02.424523880Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:02.430194838Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:02.433610296Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:02.698228463Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:02.707630880Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:02.713533838Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:02.976188088Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:02.982259421Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:02.985501046Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:03.249726255Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:03.256486963Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:03.259814422Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:03.521520255Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:03.527336005Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:03.530941755Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:03.789558922Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:03.795686464Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:03.798933922Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:04.060206422Z INFO:     192.168.65.1:30794 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:04.066357005Z INFO:     192.168.65.1:30794 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:04.070053922Z INFO:     192.168.65.1:30794 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:14:04.260015005Z INFO:     192.168.65.1:22761 - "GET /metrics HTTP/1.1" 200 OK
+2026-12-14T11:14:04.264868755Z INFO:     192.168.65.1:22761 - "GET /v2/server/info HTTP/1.1" 200 OK
+2026-12-14T11:14:04.268169047Z INFO:     192.168.65.1:22761 - "GET /readiness HTTP/1.1" 200 OK
+2026-12-14T11:13:48.947876846Z /app/workflows/roboflow_workflows/http_contract/entities.py:299: UserWarning: Field name "schema" in "WorkflowsBlocksSchemaDescription" shadows an attribute in parent "BaseModel"
+2026-12-14T11:13:48.947892804Z   class WorkflowsBlocksSchemaDescription(BaseModel):
+2026-12-14T11:13:51.174184680Z /opt/venv/lib/python3.12/site-packages/deprecate/deprecation.py:319: FutureWarning: target=None is deprecated since `v0.8`; use `TargetMode.NOTIFY` instead. Will be removed in `v1.0`.
+2026-12-14T11:13:51.174199222Z   return _callable_pack(source, _stacklevel + 1, _is_static)  # type: ignore[call-arg, arg-type]
+2026-12-14T11:13:51.293154514Z /app/workflows/roboflow_workflows/core_steps/visualizations/common/annotators/halo.py:52: FutureWarning: The `ensure_cv2_image_for_annotation` was deprecated since v0.27.0 in favor of `supervision.utils.conversion.ensure_cv2_image_for_class_method`. It will be removed in v0.31.0.
+2026-12-14T11:13:51.293170222Z   @ensure_cv2_image_for_annotation
+2026-12-14T11:13:51.631605472Z INFO:     Started server process [1]
+2026-12-14T11:13:51.631619389Z INFO:     Waiting for application startup.
+2026-12-14T11:13:51.644570430Z INFO:     Application startup complete.
+2026-12-14T11:13:51.644813180Z INFO:     Uvicorn running on http://0.0.0.0:9001 (Press CTRL+C to quit)
+2026-12-14T11:13:53.061403750Z INFO:inference_model_manager.model_manager:Loading 'yolov8m-640' (model=yolov8m-640) with backend=direct, device=None, batch_max_size=0
+2026-12-14T11:13:53.061417500Z INFO:inference_model_manager.backends.direct:DirectBackend(yolov8m-640): loading model (device=default, decoder=imagecodecs)
+2026-12-14T11:13:53.198994000Z /app/workflows/roboflow_workflows/http_contract/entities.py:299: UserWarning: Field name "schema" in "WorkflowsBlocksSchemaDescription" shadows an attribute in parent "BaseModel"
+2026-12-14T11:13:53.199007625Z   class WorkflowsBlocksSchemaDescription(BaseModel):
+2026-12-14T11:13:53.698938709Z INFO:inference_model_manager.backends.direct:DirectBackend(yolov8m-640): ready | model_type=YOLOv8ForObjectDetectionOnnx | device=cpu | decoder=imagecodecs | class_names=80 | model_max_batch=None | executor=shared
+2026-12-14T11:13:53.699403625Z INFO:inference_model_manager.model_manager:Model 'yolov8m-640' loaded (state=loaded, device=cpu)
+2026-12-14T11:13:54.082491917Z /opt/venv/lib/python3.12/site-packages/deprecate/deprecation.py:319: FutureWarning: target=None is deprecated since `v0.8`; use `TargetMode.NOTIFY` instead. Will be removed in `v1.0`.
+2026-12-14T11:13:54.082509584Z   return _callable_pack(source, _stacklevel + 1, _is_static)  # type: ignore[call-arg, arg-type]
+2026-12-14T11:13:54.143272376Z /app/workflows/roboflow_workflows/core_steps/visualizations/common/annotators/halo.py:52: FutureWarning: The `ensure_cv2_image_for_annotation` was deprecated since v0.27.0 in favor of `supervision.utils.conversion.ensure_cv2_image_for_class_method`. It will be removed in v0.31.0.
+2026-12-14T11:13:54.143282667Z   @ensure_cv2_image_for_annotation
+2026-12-14T11:13:54.400632376Z INFO:streamvision.stream_manager.manager_app.app:Inference Pipeline Processes Manager is ready to accept connections at ('127.0.0.1', 7070)
+2026-12-14T11:13:56.073328168Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,072", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.073624585Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,073", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.073627877Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,073", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.073629043Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,073", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.077156418Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,077", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.077157585Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,077", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.077290960Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,077", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.080571668Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,080", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.080667085Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,080", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.080749502Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,080", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.081875710Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,081", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.086134918Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,086", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.086141168Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,086", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.086269377Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,086", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.086419710Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,086", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.086552627Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,086", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.086641127Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,086", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.086743127Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,086", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.086966002Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,086", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.087128668Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,086", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.087129752Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,086", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.087130752Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,086", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.088247210Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,088", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.088249960Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,088", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}
+2026-12-14T11:13:56.089443502Z {"message": "Rejecting request to /v2/models/infer: concurrent request limit 2 reached", "severity": "WARNING", "logger": "inference_server.middlewares.concurrency_limit", "timestamp": "2026-12-14 11:13:56,089", "filename": "concurrency_limit.py", "func_name": "__call__", "lineno": 136}

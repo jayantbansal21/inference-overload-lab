@@ -1,0 +1,268 @@
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+<venv>/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+bringing up nodes...
+bringing up nodes...
+
+........................................................................ [  5%]
+........................................................................ [ 11%]
+........................................................................ [ 17%]
+........................................................................ [ 23%]
+........................................................................ [ 29%]
+........................................................................ [ 35%]
+..............................................................F......... [ 41%]
+.....FF................................................................. [ 47%]
+........................................................................ [ 53%]
+........................................................................ [ 59%]
+........................................................................ [ 65%]
+........................................................................ [ 71%]
+........................................................................ [ 77%]
+........................................................................ [ 83%]
+........................................................................ [ 89%]
+........................................................................ [ 95%]
+.........FF......................................                        [100%]
+=================================== FAILURES ===================================
+_ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-3] _
+[gw0] darwin -- Python 3.13.4 <venv>/bin/python
+
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11b555040>
+fmt = 'WEBP', orientation = 3
+
+    @pytest.mark.parametrize("orientation", [3, 6, 8])
+    @pytest.mark.parametrize("fmt", sorted(_ORIENTED_FORMATS))
+    def test_decoded_pixels_equal_cv2_imdecode(self, fmt, orientation):
+        pytest.importorskip("imagecodecs")
+        cv2 = pytest.importorskip("cv2")
+        data = _encode_with_orientation(fmt, orientation)
+        expected = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR)
+        result = make_decoder("imagecodecs")(data)
+        if fmt == "JPEG":
+            _assert_close(result, expected)
+        else:
+>           np.testing.assert_array_equal(result, expected)
+E           AssertionError: 
+E           Arrays are not equal
+E           
+E           Mismatched elements: 2304 / 4608 (50%)
+E           Max absolute difference among violations: 1
+E           Max relative difference among violations: 0.00392157
+E            ACTUAL: array([[[  0,   0, 255],
+E                   [  0,   0, 255],
+E                   [  0,   0, 255],...
+E            DESIRED: array([[[  0, 255, 255],
+E                   [  0, 255, 255],
+E                   [  0, 255, 255],...
+
+tests/unit_tests/backends/test_decode.py:354: AssertionError
+_ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-6] _
+[gw0] darwin -- Python 3.13.4 <venv>/bin/python
+
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11b5554f0>
+fmt = 'WEBP', orientation = 6
+
+    @pytest.mark.parametrize("orientation", [3, 6, 8])
+    @pytest.mark.parametrize("fmt", sorted(_ORIENTED_FORMATS))
+    def test_decoded_pixels_equal_cv2_imdecode(self, fmt, orientation):
+        pytest.importorskip("imagecodecs")
+        cv2 = pytest.importorskip("cv2")
+        data = _encode_with_orientation(fmt, orientation)
+        expected = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR)
+        result = make_decoder("imagecodecs")(data)
+        if fmt == "JPEG":
+            _assert_close(result, expected)
+        else:
+>           np.testing.assert_array_equal(result, expected)
+E           AssertionError: 
+E           Arrays are not equal
+E           
+E           (shapes (32, 48, 3), (48, 32, 3) mismatch)
+E            ACTUAL: array([[[  0,   0, 255],
+E                   [  0,   0, 255],
+E                   [  0,   0, 255],...
+E            DESIRED: array([[[255,   0,   0],
+E                   [255,   0,   0],
+E                   [255,   0,   0],...
+
+tests/unit_tests/backends/test_decode.py:354: AssertionError
+_ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-8] _
+[gw0] darwin -- Python 3.13.4 <venv>/bin/python
+
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11b5b6eb0>
+fmt = 'WEBP', orientation = 8
+
+    @pytest.mark.parametrize("orientation", [3, 6, 8])
+    @pytest.mark.parametrize("fmt", sorted(_ORIENTED_FORMATS))
+    def test_decoded_pixels_equal_cv2_imdecode(self, fmt, orientation):
+        pytest.importorskip("imagecodecs")
+        cv2 = pytest.importorskip("cv2")
+        data = _encode_with_orientation(fmt, orientation)
+        expected = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR)
+        result = make_decoder("imagecodecs")(data)
+        if fmt == "JPEG":
+            _assert_close(result, expected)
+        else:
+>           np.testing.assert_array_equal(result, expected)
+E           AssertionError: 
+E           Arrays are not equal
+E           
+E           (shapes (32, 48, 3), (48, 32, 3) mismatch)
+E            ACTUAL: array([[[  0,   0, 255],
+E                   [  0,   0, 255],
+E                   [  0,   0, 255],...
+E            DESIRED: array([[[  0, 255,   0],
+E                   [  0, 255,   0],
+E                   [  0, 255,   0],...
+
+tests/unit_tests/backends/test_decode.py:354: AssertionError
+_ TestCapacityChurn.test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim _
+[gw1] darwin -- Python 3.13.4 <venv>/bin/python
+
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x1222c8290>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1222cc750>
+
+    def test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim(
+        self, monkeypatch
+    ):
+        # A load evicts "a". While it builds, "a" is requested again and loads
+        # too: the in-progress load holds no slot, so the second load evicts
+        # nothing. When the first load registers, every other resident has a
+        # request in flight, so its post-load pass cannot trim. Nothing else
+        # trims, so the cap stays exceeded after the requests end.
+        import inference_model_manager.configuration as cfg
+    
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
+        mm = ModelManager()
+        backends: dict = {}
+        _patch_create_backend(mm, backends)
+        mm.load("a", api_key="")
+        mm.load("b", api_key="")
+        backends["a"].last_used_ts = 1.0
+        backends["b"].last_used_ts = 2.0
+        busy = contextlib.ExitStack()
+        fake_create = mm._create_backend
+    
+        def create_while_a_reloads(model_id, api_key, backend, **kwargs):
+            if model_id == "c":
+                mm.load("a", api_key="")
+                busy.enter_context(mm._pending_request("a"))
+                busy.enter_context(mm._pending_request("b"))
+            return fake_create(model_id, api_key, backend, **kwargs)
+    
+        mm._create_backend = create_while_a_reloads
+        try:
+            mm.load("c", api_key="")
+            assert set(mm.loaded_models) == {"a", "b", "c"}
+            busy.close()
+            _wait_until(lambda: len(mm) <= 2)
+            after = set(mm.loaded_models)
+        finally:
+            busy.close()
+            mm.shutdown()
+    
+>       assert len(after) == 2
+E       AssertionError: assert 3 == 2
+E        +  where 3 = len({'a', 'b', 'c'})
+
+tests/unit_tests/test_model_manager.py:2694: AssertionError
+__ TestCapacityChurn.test_deferred_trim_waits_while_every_resident_stays_busy __
+[gw1] darwin -- Python 3.13.4 <venv>/bin/python
+
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x12225abe0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1222cd160>
+
+    def test_deferred_trim_waits_while_every_resident_stays_busy(self, monkeypatch):
+        import inference_model_manager.configuration as cfg
+    
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
+        mm = ModelManager()
+        backends: dict = {}
+        _patch_create_backend(mm, backends)
+        mm.load("a", api_key="")
+        mm.load("b", api_key="")
+        backends["a"].last_used_ts = 1.0
+        backends["b"].last_used_ts = 2.0
+        first_a, rest = contextlib.ExitStack(), contextlib.ExitStack()
+        fake_create = mm._create_backend
+    
+        def create_while_a_reloads(model_id, api_key, backend, **kwargs):
+            if model_id == "c":
+                mm.load("a", api_key="")
+                first_a.enter_context(mm._pending_request("a"))
+                rest.enter_context(mm._pending_request("a"))
+                rest.enter_context(mm._pending_request("b"))
+            return fake_create(model_id, api_key, backend, **kwargs)
+    
+        mm._create_backend = create_while_a_reloads
+        try:
+            mm.load("c", api_key="")
+            first_a.close()
+>           _wait_until(lambda: mm._deferred_trim_for == "c")
+
+tests/unit_tests/test_model_manager.py:2723: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/unit_tests/test_model_manager.py:2476: in _wait_until
+    while not condition() and time.monotonic() < deadline:
+              ^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+>   _wait_until(lambda: mm._deferred_trim_for == "c")
+                        ^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'ModelManager' object has no attribute '_deferred_trim_for'
+
+tests/unit_tests/test_model_manager.py:2723: AttributeError
+=========================== short test summary info ============================
+FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-3]
+FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-6]
+FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-8]
+FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim
+FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_deferred_trim_waits_while_every_resident_stays_busy
+5 failed, 1196 passed in 14.98s

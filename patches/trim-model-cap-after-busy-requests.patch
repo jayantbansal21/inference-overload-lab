@@ -1,0 +1,194 @@
+diff --git a/inference_model_manager/inference_model_manager/model_manager.py b/inference_model_manager/inference_model_manager/model_manager.py
+index 72fb9d2..472053f 100644
+--- a/inference_model_manager/inference_model_manager/model_manager.py
++++ b/inference_model_manager/inference_model_manager/model_manager.py
+@@ -272,6 +272,9 @@ class ModelManager:
+         # Set by shutdown() before draining — closes admission so nothing new
+         # is queued while in-flight work finishes.
+         self._closed = False
++        # The model whose post-load pass could not trim to the cap because
++        # every candidate was busy. The end of a request retries that trim.
++        self._deferred_trim_for: Optional[str] = None
+ 
+         self._inflight_loop: Optional[asyncio.AbstractEventLoop] = None
+         self._inflight_semaphores: Dict[str, asyncio.Semaphore] = {}
+@@ -548,9 +551,10 @@ class ModelManager:
+ 
+         Returns None if nothing needs to be evicted this pass, or if a
+         finished load of ``incoming`` cannot trim because every candidate
+-        is busy, otherwise the list of (model_id, backend, stream pipeline or
+-        None) triples already popped from ``_backends`` and
+-        ``_stream_pipelines`` (empty if every other model is pinned).
++        is busy (the end of the next request retries that trim), otherwise
++        the list of (model_id, backend, stream pipeline or None) triples
++        already popped from ``_backends`` and ``_stream_pipelines`` (empty if
++        every other model is pinned).
+ 
+         Raises:
+             ModelCapacityExhaustedError: If ``incoming`` is still loading,
+@@ -587,6 +591,7 @@ class ModelManager:
+             idle = [c for c in pool if c[1] not in busy]
+             if not idle and pool and not pressure:
+                 if load_finished:
++                    self._deferred_trim_for = incoming
+                     return None
+                 raise ModelCapacityExhaustedError(
+                     f"Cannot load '{incoming}': INFERENCE_MAX_ACTIVE_MODELS="
+@@ -657,6 +662,39 @@ class ModelManager:
+                 del started[token]
+                 if not started:
+                     del self._pending_requests[model_id]
++                trim_for = self._claim_deferred_trim()
++            if trim_for is not None:
++                threading.Thread(
++                    target=self._run_deferred_trim,
++                    args=(trim_for,),
++                    name="mm-trim",
++                    daemon=True,
++                ).start()
++
++    def _claim_deferred_trim(self) -> Optional[str]:
++        """Claim the trim that a post-load pass skipped, once it can run.
++
++        A finished load does not evict a busy model. The end of a request is
++        the first moment a resident can become idle, so it retries the trim.
++        The caller holds the lifecycle lock.
++
++        Returns:
++            The model the skipped pass loaded, or None if no trim is due.
++        """
++        incoming = self._deferred_trim_for
++        if incoming is None or self._loading_ids or self._closed:
++            return None
++        self._deferred_trim_for = None
++        max_active = cfg.INFERENCE_MAX_ACTIVE_MODELS
++        if max_active <= 0 or len(self._backends) <= max_active:
++            return None
++        return incoming
++
++    def _run_deferred_trim(self, incoming: str) -> None:
++        try:
++            self._evict_for_capacity(incoming=incoming, load_finished=True)
++        except Exception:
++            logger.warning("Deferred trim to the model cap failed", exc_info=True)
+ 
+     def _admit(
+         self, model_id: str, queued: bool = False
+diff --git a/inference_model_manager/tests/unit_tests/test_model_manager.py b/inference_model_manager/tests/unit_tests/test_model_manager.py
+index 4dadca0..f131759 100644
+--- a/inference_model_manager/tests/unit_tests/test_model_manager.py
++++ b/inference_model_manager/tests/unit_tests/test_model_manager.py
+@@ -6,9 +6,11 @@ Uses mock backends — no real models, no GPU, no torch. Fast.
+ from __future__ import annotations
+ 
+ import asyncio
++import contextlib
+ import contextvars
+ import gc
+ import threading
++import time
+ import weakref
+ from concurrent.futures import Future, ThreadPoolExecutor
+ from types import SimpleNamespace
+@@ -2469,6 +2471,12 @@ def _pending_counts(manager: ModelManager) -> Dict[str, int]:
+     return counts
+ 
+ 
++def _wait_until(condition, timeout_s: float = 2.0) -> None:
++    deadline = time.monotonic() + timeout_s
++    while not condition() and time.monotonic() < deadline:
++        time.sleep(0.01)
++
++
+ async def _until_pending(manager: ModelManager, expected: Dict[str, int]) -> None:
+     while _pending_counts(manager) != expected:
+         await asyncio.sleep(0)
+@@ -2644,6 +2652,88 @@ class TestCapacityChurn:
+         assert len(after) == 2
+         assert "c" in after
+ 
++    def test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim(
++        self, monkeypatch
++    ):
++        # A load evicts "a". While it builds, "a" is requested again and loads
++        # too: the in-progress load holds no slot, so the second load evicts
++        # nothing. When the first load registers, every other resident has a
++        # request in flight, so its post-load pass cannot trim. Nothing else
++        # trims, so the cap stays exceeded after the requests end.
++        import inference_model_manager.configuration as cfg
++
++        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
++        mm = ModelManager()
++        backends: dict = {}
++        _patch_create_backend(mm, backends)
++        mm.load("a", api_key="")
++        mm.load("b", api_key="")
++        backends["a"].last_used_ts = 1.0
++        backends["b"].last_used_ts = 2.0
++        busy = contextlib.ExitStack()
++        fake_create = mm._create_backend
++
++        def create_while_a_reloads(model_id, api_key, backend, **kwargs):
++            if model_id == "c":
++                mm.load("a", api_key="")
++                busy.enter_context(mm._pending_request("a"))
++                busy.enter_context(mm._pending_request("b"))
++            return fake_create(model_id, api_key, backend, **kwargs)
++
++        mm._create_backend = create_while_a_reloads
++        try:
++            mm.load("c", api_key="")
++            assert set(mm.loaded_models) == {"a", "b", "c"}
++            busy.close()
++            _wait_until(lambda: len(mm) <= 2)
++            after = set(mm.loaded_models)
++        finally:
++            busy.close()
++            mm.shutdown()
++
++        assert len(after) == 2
++        assert "c" in after
++
++    def test_deferred_trim_waits_while_every_resident_stays_busy(self, monkeypatch):
++        import inference_model_manager.configuration as cfg
++
++        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
++        mm = ModelManager()
++        backends: dict = {}
++        _patch_create_backend(mm, backends)
++        mm.load("a", api_key="")
++        mm.load("b", api_key="")
++        backends["a"].last_used_ts = 1.0
++        backends["b"].last_used_ts = 2.0
++        first_a, rest = contextlib.ExitStack(), contextlib.ExitStack()
++        fake_create = mm._create_backend
++
++        def create_while_a_reloads(model_id, api_key, backend, **kwargs):
++            if model_id == "c":
++                mm.load("a", api_key="")
++                first_a.enter_context(mm._pending_request("a"))
++                rest.enter_context(mm._pending_request("a"))
++                rest.enter_context(mm._pending_request("b"))
++            return fake_create(model_id, api_key, backend, **kwargs)
++
++        mm._create_backend = create_while_a_reloads
++        try:
++            mm.load("c", api_key="")
++            first_a.close()
++            _wait_until(lambda: mm._deferred_trim_for == "c")
++            while_busy = set(mm.loaded_models)
++            rest.close()
++            _wait_until(lambda: len(mm) <= 2)
++            after = set(mm.loaded_models)
++        finally:
++            first_a.close()
++            rest.close()
++            mm.shutdown()
++
++        assert while_busy == {"a", "b", "c"}
++        assert len(after) == 2
++        assert "c" in after
++
+     @pytest.mark.parametrize("pressure", [False, True])
+     def test_idle_unserved_model_is_evicted_before_a_busy_one(
+         self, monkeypatch, pressure

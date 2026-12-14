@@ -1,0 +1,31 @@
+== try 1
+before traffic: ['yolov8n-640', 'yolov8s-640']
+traffic stopped: ['yolov8n-640', 'yolov8s-640']
+idle    30s: 2 ['yolov8n-640', 'yolov8s-640']
+idle    60s: 2 ['yolov8n-640', 'yolov8s-640']
+idle    90s: 2 ['yolov8n-640', 'yolov8s-640']
+idle   120s: 2 ['yolov8n-640', 'yolov8s-640']
+idle   150s: 2 ['yolov8n-640', 'yolov8s-640']
+idle   180s: 2 ['yolov8n-640', 'yolov8s-640']
+exit=0
+== try 2
+before traffic: ['yolov8n-640', 'yolov8s-640']
+traffic stopped: ['yolov8n-640', 'yolov8s-640']
+idle    30s: 2 ['yolov8n-640', 'yolov8s-640']
+idle    60s: 2 ['yolov8n-640', 'yolov8s-640']
+idle    90s: 2 ['yolov8n-640', 'yolov8s-640']
+idle   120s: 2 ['yolov8n-640', 'yolov8s-640']
+idle   150s: 2 ['yolov8n-640', 'yolov8s-640']
+idle   180s: 2 ['yolov8n-640', 'yolov8s-640']
+exit=0
+== try 3
+before traffic: ['yolov8n-640', 'yolov8s-640']
+traffic stopped: ['yolov11n-640', 'yolov8n-640', 'yolov8s-640']
+idle    30s: 3 ['yolov11n-640', 'yolov8n-640', 'yolov8s-640']
+idle    60s: 3 ['yolov11n-640', 'yolov8n-640', 'yolov8s-640']
+idle    90s: 3 ['yolov11n-640', 'yolov8n-640', 'yolov8s-640']
+idle   120s: 3 ['yolov11n-640', 'yolov8n-640', 'yolov8s-640']
+idle   150s: 3 ['yolov11n-640', 'yolov8n-640', 'yolov8s-640']
+idle   180s: 3 ['yolov11n-640', 'yolov8n-640', 'yolov8s-640']
+exit=0
+[exited with code 0]

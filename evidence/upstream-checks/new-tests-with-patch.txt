@@ -1,0 +1,11 @@
+## new tests, 10 runs, with the patch
+2 passed, 166 deselected in 1.08s
+2 passed, 166 deselected in 1.05s
+2 passed, 166 deselected in 1.14s
+2 passed, 166 deselected in 1.06s
+2 passed, 166 deselected in 1.10s
+2 passed, 166 deselected in 1.05s
+2 passed, 166 deselected in 1.07s
+2 passed, 166 deselected in 1.07s
+2 passed, 166 deselected in 1.05s
+2 passed, 166 deselected in 1.07s
