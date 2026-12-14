@@ -59,8 +59,8 @@ bringing up nodes...
 ........................................................................ [ 23%]
 ........................................................................ [ 29%]
 ........................................................................ [ 35%]
-........................................................................ [ 41%]
-....FFF................................................................. [ 47%]
+....................................................F................... [ 41%]
+F..........F............................................................ [ 47%]
 ........................................................................ [ 53%]
 ........................................................................ [ 59%]
 ........................................................................ [ 65%]
@@ -69,12 +69,12 @@ bringing up nodes...
 ........................................................................ [ 83%]
 ........................................................................ [ 89%]
 ........................................................................ [ 95%]
-.................................................                        [100%]
+...................................................                      [100%]
 =================================== FAILURES ===================================
 _ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-3] _
 [gw0] darwin -- Python 3.13.4 <venv>/bin/python
 
-self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11bed9040>
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11bad1040>
 fmt = 'WEBP', orientation = 3
 
     @pytest.mark.parametrize("orientation", [3, 6, 8])
@@ -106,7 +106,7 @@ tests/unit_tests/backends/test_decode.py:354: AssertionError
 _ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-6] _
 [gw0] darwin -- Python 3.13.4 <venv>/bin/python
 
-self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11bed94f0>
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11bad14f0>
 fmt = 'WEBP', orientation = 6
 
     @pytest.mark.parametrize("orientation", [3, 6, 8])
@@ -136,7 +136,7 @@ tests/unit_tests/backends/test_decode.py:354: AssertionError
 _ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-8] _
 [gw0] darwin -- Python 3.13.4 <venv>/bin/python
 
-self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11bf37070>
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11bb2b150>
 fmt = 'WEBP', orientation = 8
 
     @pytest.mark.parametrize("orientation", [3, 6, 8])
@@ -167,4 +167,4 @@ tests/unit_tests/backends/test_decode.py:354: AssertionError
 FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-3]
 FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-6]
 FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-8]
-3 failed, 1198 passed in 13.45s
+3 failed, 1200 passed in 15.67s

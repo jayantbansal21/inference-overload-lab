@@ -272,8 +272,9 @@ class ModelManager:
         # Set by shutdown() before draining — closes admission so nothing new
         # is queued while in-flight work finishes.
         self._closed = False
-        # The model whose post-load pass could not trim to the cap because
-        # every candidate was busy. The end of a request retries that trim.
+        # The newest model whose post-load pass could not trim to the cap
+        # because every candidate was busy. When the last request of a model
+        # ends, a retry trims to the cap in one pass.
         self._deferred_trim_for: Optional[str] = None
 
         self._inflight_loop: Optional[asyncio.AbstractEventLoop] = None
@@ -551,7 +552,8 @@ class ModelManager:
 
         Returns None if nothing needs to be evicted this pass, or if a
         finished load of ``incoming`` cannot trim because every candidate
-        is busy (the end of the next request retries that trim), otherwise
+        is busy (the end of the last request of a model retries that trim),
+        or if a finished load runs after ``shutdown()`` starts, otherwise
         the list of (model_id, backend, stream pipeline or None) triples
         already popped from ``_backends`` and ``_stream_pipelines`` (empty if
         every other model is pinned).
@@ -562,6 +564,9 @@ class ModelManager:
                 candidate is busy.
         """
         with self._lifecycle_lock:
+            if load_finished and self._closed:
+                # shutdown() unloads every model, and a pop here races with it.
+                return None
             max_active = cfg.INFERENCE_MAX_ACTIVE_MODELS
             incoming_slots = 0 if load_finished else 1
             total_reserved = len(self._backends) + incoming_slots
@@ -660,9 +665,10 @@ class ModelManager:
             with self._lifecycle_lock:
                 started = self._pending_requests[model_id]
                 del started[token]
+                trim_for = None
                 if not started:
                     del self._pending_requests[model_id]
-                trim_for = self._claim_deferred_trim()
+                    trim_for = self._claim_deferred_trim()
             if trim_for is not None:
                 threading.Thread(
                     target=self._run_deferred_trim,
@@ -674,9 +680,9 @@ class ModelManager:
     def _claim_deferred_trim(self) -> Optional[str]:
         """Claim the trim that a post-load pass skipped, once it can run.
 
-        A finished load does not evict a busy model. The end of a request is
-        the first moment a resident can become idle, so it retries the trim.
-        The caller holds the lifecycle lock.
+        A finished load does not evict a busy model. The end of the last
+        request of a model is the first moment that model can become idle, so
+        it retries the trim. The caller holds the lifecycle lock.
 
         Returns:
             The model the skipped pass loaded, or None if no trim is due.

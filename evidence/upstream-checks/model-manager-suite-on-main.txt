@@ -59,8 +59,8 @@ bringing up nodes...
 ........................................................................ [ 23%]
 ........................................................................ [ 29%]
 ........................................................................ [ 35%]
-..............................................................F......... [ 41%]
-.....FF................................................................. [ 47%]
+.....................................................................F.. [ 41%]
+...F..F................................................................. [ 47%]
 ........................................................................ [ 53%]
 ........................................................................ [ 59%]
 ........................................................................ [ 65%]
@@ -69,12 +69,12 @@ bringing up nodes...
 ........................................................................ [ 83%]
 ........................................................................ [ 89%]
 ........................................................................ [ 95%]
-.........FF......................................                        [100%]
+.........FFFF......................................                      [100%]
 =================================== FAILURES ===================================
 _ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-3] _
 [gw0] darwin -- Python 3.13.4 <venv>/bin/python
 
-self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11b555040>
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x119a85040>
 fmt = 'WEBP', orientation = 3
 
     @pytest.mark.parametrize("orientation", [3, 6, 8])
@@ -106,7 +106,7 @@ tests/unit_tests/backends/test_decode.py:354: AssertionError
 _ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-6] _
 [gw0] darwin -- Python 3.13.4 <venv>/bin/python
 
-self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11b5554f0>
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x119a854f0>
 fmt = 'WEBP', orientation = 6
 
     @pytest.mark.parametrize("orientation", [3, 6, 8])
@@ -136,7 +136,7 @@ tests/unit_tests/backends/test_decode.py:354: AssertionError
 _ TestExifOrientationMatchesOpenCV.test_decoded_pixels_equal_cv2_imdecode[WEBP-8] _
 [gw0] darwin -- Python 3.13.4 <venv>/bin/python
 
-self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x11b5b6eb0>
+self = <tests.unit_tests.backends.test_decode.TestExifOrientationMatchesOpenCV object at 0x119aeaeb0>
 fmt = 'WEBP', orientation = 8
 
     @pytest.mark.parametrize("orientation", [3, 6, 8])
@@ -166,8 +166,8 @@ tests/unit_tests/backends/test_decode.py:354: AssertionError
 _ TestCapacityChurn.test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim _
 [gw1] darwin -- Python 3.13.4 <venv>/bin/python
 
-self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x1222c8290>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1222cc750>
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x1228a0290>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1228d64a0>
 
     def test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim(
         self, monkeypatch
@@ -216,8 +216,8 @@ tests/unit_tests/test_model_manager.py:2694: AssertionError
 __ TestCapacityChurn.test_deferred_trim_waits_while_every_resident_stays_busy __
 [gw1] darwin -- Python 3.13.4 <venv>/bin/python
 
-self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x12225abe0>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1222cd160>
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x122932be0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1228d5240>
 
     def test_deferred_trim_waits_while_every_resident_stays_busy(self, monkeypatch):
         import inference_model_manager.configuration as cfg
@@ -259,10 +259,56 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 E   AttributeError: 'ModelManager' object has no attribute '_deferred_trim_for'
 
 tests/unit_tests/test_model_manager.py:2723: AttributeError
+_ TestCapacityChurn.test_deferred_trim_runs_only_when_the_last_request_of_a_model_ends _
+[gw1] darwin -- Python 3.13.4 <venv>/bin/python
+
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x122932ad0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1228d4d70>
+
+    def test_deferred_trim_runs_only_when_the_last_request_of_a_model_ends(
+        self, monkeypatch
+    ):
+        import inference_model_manager.configuration as cfg
+    
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 3)
+        mm = ModelManager()
+        _patch_create_backend(mm, {})
+        for model_id in ("a", "b", "c"):
+            mm.load(model_id, api_key="")
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
+        retries: list = []
+>       monkeypatch.setattr(mm, "_run_deferred_trim", retries.append)
+E       AttributeError: <inference_model_manager.model_manager.ModelManager object at 0x121813410> has no attribute '_run_deferred_trim'
+
+tests/unit_tests/test_model_manager.py:2749: AttributeError
+___ TestCapacityChurn.test_finished_load_does_not_trim_after_shutdown_starts ___
+[gw1] darwin -- Python 3.13.4 <venv>/bin/python
+
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x122994650>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1228d7620>
+
+    def test_finished_load_does_not_trim_after_shutdown_starts(self, monkeypatch):
+        import inference_model_manager.configuration as cfg
+    
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 3)
+        mm = ModelManager()
+        _patch_create_backend(mm, {})
+        for model_id in ("a", "b", "c"):
+            mm.load(model_id, api_key="")
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
+        mm._closed = True
+        try:
+>           mm._run_deferred_trim("c")
+            ^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'ModelManager' object has no attribute '_run_deferred_trim'
+
+tests/unit_tests/test_model_manager.py:2778: AttributeError
 =========================== short test summary info ============================
 FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-3]
 FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-6]
 FAILED tests/unit_tests/backends/test_decode.py::TestExifOrientationMatchesOpenCV::test_decoded_pixels_equal_cv2_imdecode[WEBP-8]
 FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim
 FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_deferred_trim_waits_while_every_resident_stays_busy
-5 failed, 1196 passed in 14.98s
+FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_deferred_trim_runs_only_when_the_last_request_of_a_model_ends
+FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_finished_load_does_not_trim_after_shutdown_starts
+7 failed, 1196 passed in 15.57s

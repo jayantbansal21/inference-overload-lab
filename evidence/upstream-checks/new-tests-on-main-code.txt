@@ -2,12 +2,12 @@
 The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
 
   warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
-FF                                                                       [100%]
+FFFF                                                                     [100%]
 =================================== FAILURES ===================================
 _ TestCapacityChurn.test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim _
 
-self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x11d8bda30>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10b5e0e90>
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x119721a30>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1073b0e90>
 
     def test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim(
         self, monkeypatch
@@ -55,8 +55,8 @@ E        +  where 3 = len({'a', 'b', 'c'})
 tests/unit_tests/test_model_manager.py:2694: AssertionError
 __ TestCapacityChurn.test_deferred_trim_waits_while_every_resident_stays_busy __
 
-self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x11d80e9c0>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11d940b00>
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x11967a9c0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1197a8b00>
 
     def test_deferred_trim_waits_while_every_resident_stays_busy(self, monkeypatch):
         import inference_model_manager.configuration as cfg
@@ -98,7 +98,51 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 E   AttributeError: 'ModelManager' object has no attribute '_deferred_trim_for'
 
 tests/unit_tests/test_model_manager.py:2723: AttributeError
+_ TestCapacityChurn.test_deferred_trim_runs_only_when_the_last_request_of_a_model_ends _
+
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x11967a8b0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10dc85c70>
+
+    def test_deferred_trim_runs_only_when_the_last_request_of_a_model_ends(
+        self, monkeypatch
+    ):
+        import inference_model_manager.configuration as cfg
+    
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 3)
+        mm = ModelManager()
+        _patch_create_backend(mm, {})
+        for model_id in ("a", "b", "c"):
+            mm.load(model_id, api_key="")
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
+        retries: list = []
+>       monkeypatch.setattr(mm, "_run_deferred_trim", retries.append)
+E       AttributeError: <inference_model_manager.model_manager.ModelManager object at 0x119726990> has no attribute '_run_deferred_trim'
+
+tests/unit_tests/test_model_manager.py:2749: AttributeError
+___ TestCapacityChurn.test_finished_load_does_not_trim_after_shutdown_starts ___
+
+self = <tests.unit_tests.test_model_manager.TestCapacityChurn object at 0x119659250>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1197d8050>
+
+    def test_finished_load_does_not_trim_after_shutdown_starts(self, monkeypatch):
+        import inference_model_manager.configuration as cfg
+    
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 3)
+        mm = ModelManager()
+        _patch_create_backend(mm, {})
+        for model_id in ("a", "b", "c"):
+            mm.load(model_id, api_key="")
+        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
+        mm._closed = True
+        try:
+>           mm._run_deferred_trim("c")
+            ^^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'ModelManager' object has no attribute '_run_deferred_trim'
+
+tests/unit_tests/test_model_manager.py:2778: AttributeError
 =========================== short test summary info ============================
 FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim
 FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_deferred_trim_waits_while_every_resident_stays_busy
-2 failed, 166 deselected in 3.08s
+FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_deferred_trim_runs_only_when_the_last_request_of_a_model_ends
+FAILED tests/unit_tests/test_model_manager.py::TestCapacityChurn::test_finished_load_does_not_trim_after_shutdown_starts
+4 failed, 166 deselected in 3.15s

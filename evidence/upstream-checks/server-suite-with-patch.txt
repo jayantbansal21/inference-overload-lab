@@ -902,7 +902,7 @@ tests/unit_tests/workflows/test_workload.py:13: in <module>
 E   ModuleNotFoundError: No module named 'requests_mock'
 _ ERROR at setup of test_remote_step_model_id_and_cold_start_reach_the_response_headers[/workflows/run-True] _
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x122ed4a60>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x12323c8a0>
 
     @pytest.fixture
     def serverless_client(monkeypatch):
@@ -912,7 +912,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/hosted/test_serverless_remote_model_headers.py:78: ModuleNotFoundError
 _ ERROR at setup of test_remote_step_model_id_and_cold_start_reach_the_response_headers[/infer/workflows-True] _
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x122e87d90>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1231ef460>
 
     @pytest.fixture
     def serverless_client(monkeypatch):
@@ -922,7 +922,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/hosted/test_serverless_remote_model_headers.py:78: ModuleNotFoundError
 _ ERROR at setup of test_remote_step_model_id_and_cold_start_reach_the_response_headers[/ws/workflows/wf-False] _
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x122e20210>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x122cef850>
 
     @pytest.fixture
     def serverless_client(monkeypatch):
@@ -932,7 +932,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/hosted/test_serverless_remote_model_headers.py:78: ModuleNotFoundError
 _ ERROR at setup of test_remote_step_model_id_and_cold_start_reach_the_response_headers[/infer/workflows/ws/wf-False] _
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x122e20440>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x122cef8c0>
 
     @pytest.fixture
     def serverless_client(monkeypatch):
@@ -942,7 +942,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/hosted/test_serverless_remote_model_headers.py:78: ModuleNotFoundError
 _ ERROR at setup of test_warm_remote_step_reports_its_model_id_without_cold_start _
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x122e23b60>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x122cefa10>
 
     @pytest.fixture
     def serverless_client(monkeypatch):
@@ -952,7 +952,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/hosted/test_serverless_remote_model_headers.py:78: ModuleNotFoundError
 _ ERROR at setup of test_remote_model_ids_unsafe_for_a_header_value_are_left_out _
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x122e23e00>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x122ceecf0>
 
     @pytest.fixture
     def serverless_client(monkeypatch):
@@ -962,7 +962,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/hosted/test_serverless_remote_model_headers.py:78: ModuleNotFoundError
 _ ERROR at setup of test_every_legacy_stream_route_is_served_with_the_same_methods _
 
-tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x10776e520>, _basetemp=PosixPath...folders/l8/<tmp>/pytest/pytest-32'), _retention_count=3, _retention_policy='all')
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x107ac2520>, _basetemp=<tmp>/pytest/pytest-38'), _retention_count=3, _retention_policy='all')
 
     @pytest.fixture(scope="module")
     def probe(tmp_path_factory):
@@ -989,7 +989,7 @@ tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing
 E       AssertionError: <venv>/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
 E           from starlette.testclient import TestClient as TestClient  # noqa
 E         Traceback (most recent call last):
-E           File "<tmp>/pytest/pytest-32/streams_openapi0/probe.py", line 8, in <module>
+E           File "<tmp>/pytest/pytest-38/streams_openapi0/probe.py", line 8, in <module>
 E             from inference_server.app import app
 E           File "<inference>/inference_server/inference_server/app.py", line 718, in <module>
 E             from inference_server.streams.configuration import install_streams_configuration
@@ -1009,7 +1009,7 @@ E        +  where 1 = CompletedProcess(args=['<venv>/bin/python', '<tmp>/...ws.c
 tests/unit_tests/streams/test_openapi.py:101: AssertionError
 ____ ERROR at setup of test_two_segment_stream_paths_win_over_the_catch_all ____
 
-tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x10776e520>, _basetemp=PosixPath...folders/l8/<tmp>/pytest/pytest-32'), _retention_count=3, _retention_policy='all')
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x107ac2520>, _basetemp=<tmp>/pytest/pytest-38'), _retention_count=3, _retention_policy='all')
 
     @pytest.fixture(scope="module")
     def probe(tmp_path_factory):
@@ -1036,7 +1036,7 @@ tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing
 E       AssertionError: <venv>/lib/python3.13/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
 E           from starlette.testclient import TestClient as TestClient  # noqa
 E         Traceback (most recent call last):
-E           File "<tmp>/pytest/pytest-32/streams_openapi0/probe.py", line 8, in <module>
+E           File "<tmp>/pytest/pytest-38/streams_openapi0/probe.py", line 8, in <module>
 E             from inference_server.app import app
 E           File "<inference>/inference_server/inference_server/app.py", line 718, in <module>
 E             from inference_server.streams.configuration import install_streams_configuration
@@ -1056,8 +1056,8 @@ E        +  where 1 = CompletedProcess(args=['<venv>/bin/python', '<tmp>/...ws.c
 tests/unit_tests/streams/test_openapi.py:101: AssertionError
 _ ERROR at setup of TestStreamManagerWiring.test_manager_starts_with_the_server_host_and_stops_on_exit _
 
-self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11cd034d0>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x144d7a510>
+self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11d06f4d0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x12380f850>
 
     @pytest.fixture
     def stream_env(self, monkeypatch):
@@ -1067,8 +1067,8 @@ E       ModuleNotFoundError: No module named 'streamvision'
 tests/unit_tests/test_app_lifespan.py:711: ModuleNotFoundError
 _ ERROR at setup of TestStreamManagerWiring.test_manager_is_stopped_before_the_gateway _
 
-self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11cd03610>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x144e4eba0>
+self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11d06f610>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14514b310>
 
     @pytest.fixture
     def stream_env(self, monkeypatch):
@@ -1078,8 +1078,8 @@ E       ModuleNotFoundError: No module named 'streamvision'
 tests/unit_tests/test_app_lifespan.py:711: ModuleNotFoundError
 _ ERROR at setup of TestStreamManagerWiring.test_manager_surviving_terminate_is_killed _
 
-self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11ddec050>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x144e4c910>
+self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11e14c050>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x145148f30>
 
     @pytest.fixture
     def stream_env(self, monkeypatch):
@@ -1089,8 +1089,8 @@ E       ModuleNotFoundError: No module named 'streamvision'
 tests/unit_tests/test_app_lifespan.py:711: ModuleNotFoundError
 _ ERROR at setup of TestStreamManagerWiring.test_manager_dying_early_is_logged _
 
-self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11ddec640>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x144e4eeb0>
+self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11e14c640>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14514add0>
 
     @pytest.fixture
     def stream_env(self, monkeypatch):
@@ -1100,8 +1100,8 @@ E       ModuleNotFoundError: No module named 'streamvision'
 tests/unit_tests/test_app_lifespan.py:711: ModuleNotFoundError
 _ ERROR at setup of TestStreamManagerWiring.test_early_exit_check_is_cancelled_by_shutdown _
 
-self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11dacdfd0>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14491e580>
+self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11de5dfd0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x144c17850>
 
     @pytest.fixture
     def stream_env(self, monkeypatch):
@@ -1111,8 +1111,8 @@ E       ModuleNotFoundError: No module named 'streamvision'
 tests/unit_tests/test_app_lifespan.py:711: ModuleNotFoundError
 ____ ERROR at setup of TestStreamManagerWiring.test_flag_off_starts_nothing ____
 
-self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11caf3bd0>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14491c670>
+self = <tests.unit_tests.test_app_lifespan.TestStreamManagerWiring object at 0x11ce7fbd0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x144c14c90>
 
     @pytest.fixture
     def stream_env(self, monkeypatch):
@@ -1122,7 +1122,7 @@ E       ModuleNotFoundError: No module named 'streamvision'
 tests/unit_tests/test_app_lifespan.py:711: ModuleNotFoundError
 ____ ERROR at setup of test_request_source_tags_reach_the_remote_step_call _____
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14777e660>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x148f1a270>
 
     @pytest.fixture
     def outbound_calls(monkeypatch):
@@ -1132,7 +1132,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/usage/test_remote_step_source_tags.py:73: ModuleNotFoundError
 _ ERROR at setup of test_every_workflow_run_route_forwards_the_query_source_info[/workflows/run] _
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14777def0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x148f196a0>
 
     @pytest.fixture
     def outbound_calls(monkeypatch):
@@ -1142,7 +1142,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/usage/test_remote_step_source_tags.py:73: ModuleNotFoundError
 _ ERROR at setup of test_every_workflow_run_route_forwards_the_query_source_info[/infer/workflows] _
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14777eba0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x148f19080>
 
     @pytest.fixture
     def outbound_calls(monkeypatch):
@@ -1152,7 +1152,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/usage/test_remote_step_source_tags.py:73: ModuleNotFoundError
 _ ERROR at setup of test_every_workflow_run_route_forwards_the_query_source_info[/ws/workflows/wf] _
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x149094d00>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1492e7150>
 
     @pytest.fixture
     def outbound_calls(monkeypatch):
@@ -1162,7 +1162,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/usage/test_remote_step_source_tags.py:73: ModuleNotFoundError
 _ ERROR at setup of test_forwarded_source_info_is_the_one_the_request_row_records _
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x149097460>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1492e4b40>
 
     @pytest.fixture
     def outbound_calls(monkeypatch):
@@ -1172,7 +1172,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/usage/test_remote_step_source_tags.py:73: ModuleNotFoundError
 ___________ ERROR at setup of test_external_source_is_not_forwarded ____________
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x149096b30>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1492e5e10>
 
     @pytest.fixture
     def outbound_calls(monkeypatch):
@@ -1182,7 +1182,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/usage/test_remote_step_source_tags.py:73: ModuleNotFoundError
 ______ ERROR at setup of test_untagged_request_adds_no_source_parameters _______
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x149096900>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1492e60b0>
 
     @pytest.fixture
     def outbound_calls(monkeypatch):
@@ -1192,7 +1192,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/usage/test_remote_step_source_tags.py:73: ModuleNotFoundError
 _____ ERROR at setup of test_tags_of_one_request_do_not_leak_into_the_next _____
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x149095c50>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1492e5860>
 
     @pytest.fixture
     def outbound_calls(monkeypatch):
@@ -1274,7 +1274,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14723cc90>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14857b9a0>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -1394,7 +1394,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x148b66eb0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x147bf4e50>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -1514,7 +1514,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1486ccd70>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14857ac80>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -1634,7 +1634,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1481d7a10>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x148bb75b0>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -1754,7 +1754,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14818da90>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1465ea350>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -1874,7 +1874,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1470bdd30>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1484bf1c0>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -1994,7 +1994,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1470bc590>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x148e37930>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -2114,7 +2114,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14723c280>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x148579c50>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -2234,7 +2234,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1481d4910>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x148bb6350>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -2354,7 +2354,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x148861470>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x148b424a0>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -2474,7 +2474,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1468ef1c0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x147ca6580>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -2594,7 +2594,7 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1468eda90>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1486f3ee0>
 
     @pytest.fixture
     def saved_specification(monkeypatch):
@@ -2643,7 +2643,7 @@ E                   ImportError: import error in inference_server.workflows: No 
 =================================== FAILURES ===================================
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[0] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11a764a50>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aac4a50>
 seed = 0
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2656,7 +2656,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[1] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x1191bd6d0>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x1197156d0>
 seed = 1
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2669,7 +2669,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[2] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x119093e10>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x1195f3e10>
 seed = 2
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2682,7 +2682,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[3] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x119093ce0>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x1195f3ce0>
 seed = 3
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2695,7 +2695,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[4] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ae017f0>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b1dd7f0>
 seed = 4
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2708,7 +2708,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[5] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11a951e10>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11acc9e10>
 seed = 5
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2721,7 +2721,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[6] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11a952140>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11acca140>
 seed = 6
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2734,7 +2734,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[7] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11a90ac50>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ac6ac50>
 seed = 7
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2747,7 +2747,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[8] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11a90ad50>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ac6ad50>
 seed = 8
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2760,7 +2760,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[9] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11919bc50>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x1196efc50>
 seed = 9
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2773,7 +2773,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[10] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11919bf20>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x1196eff20>
 seed = 10
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2786,7 +2786,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[11] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aedcc90>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b244d70>
 seed = 11
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2799,7 +2799,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[12] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aedce50>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b244f30>
 seed = 12
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2812,7 +2812,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[13] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11a82b380>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ab53380>
 seed = 13
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2825,7 +2825,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[14] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aa5a690>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ae22690>
 seed = 14
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2838,7 +2838,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[15] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11adf4590>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b1e4590>
 seed = 15
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2851,7 +2851,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[16] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11addec50>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b1c6c50>
 seed = 16
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2864,7 +2864,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[17] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11added00>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b1c6d00>
 seed = 17
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2877,7 +2877,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[18] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ae94c30>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b158c30>
 seed = 18
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2890,7 +2890,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[19] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ae94af0>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b158af0>
 seed = 19
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2903,7 +2903,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[20] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x1192c0830>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x1197d0830>
 seed = 20
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2916,7 +2916,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[21] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aaeae50>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11af165d0>
 seed = 21
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2929,7 +2929,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[22] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aaebf50>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11af17c50>
 seed = 22
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2942,7 +2942,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[23] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ade57f0>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b1d18d0>
 seed = 23
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2955,7 +2955,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[24] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ade5940>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b1d1a20>
 seed = 24
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2968,7 +2968,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[25] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ae0c350>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b1bc350>
 seed = 25
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2981,7 +2981,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[26] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ae0c410>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11b1bc410>
 seed = 26
 
     @pytest.mark.parametrize("seed", range(40))
@@ -2994,7 +2994,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[27] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x1192afde0>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x119805e50>
 seed = 27
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3007,7 +3007,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[28] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x1192afe80>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x1198054f0>
 seed = 28
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3020,7 +3020,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[29] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11928f8e0>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x119807f20>
 seed = 29
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3033,7 +3033,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[30] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11928f7f0>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x119807390>
 seed = 30
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3046,7 +3046,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[31] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11928ddb0>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x119805cc0>
 seed = 31
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3059,7 +3059,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[32] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aa4fe80>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ada3fc0>
 seed = 32
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3072,7 +3072,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[33] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aa4e5d0>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ada2710>
 seed = 33
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3085,7 +3085,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[34] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aa4eb70>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ada2cb0>
 seed = 34
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3098,7 +3098,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[35] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aa4e850>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ada2990>
 seed = 35
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3111,7 +3111,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[36] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aa4ca50>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ada0b90>
 seed = 36
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3124,7 +3124,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[37] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aa4da40>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ada1b80>
 seed = 37
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3137,7 +3137,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[38] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aa4e760>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ada28a0>
 seed = 38
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3150,7 +3150,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/legacy/test_action_recognition.py:126: ModuleNotFoundError
 _ TestMergeWindowSegmentsParity.test_matches_workflows_copy_over_generated_windows[39] _
 
-self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11aa4e7b0>
+self = <tests.unit_tests.legacy.test_action_recognition.TestMergeWindowSegmentsParity object at 0x11ada28f0>
 seed = 39
 
     @pytest.mark.parametrize("seed", range(40))
@@ -3235,9 +3235,9 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-legacy_client = <function legacy_client.<locals>._make at 0x122f063e0>
-validate_api_key = <AsyncMock id='4866637312'>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x122f45fd0>
+legacy_client = <function legacy_client.<locals>._make at 0x122d198a0>
+validate_api_key = <AsyncMock id='4869897728'>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1232ee890>
 
     def test_workspace_named_v2_runs_its_workflow_with_body_key(
         legacy_client, validate_api_key, monkeypatch
@@ -3290,8 +3290,8 @@ E                   ImportError: import error in inference_server.workflows: No 
 ../../../imm-venv/lib/python3.13/site-packages/_pytest/monkeypatch.py:88: ImportError
 _ test_workspace_named_v2_describe_route_without_key_answers_like_legacy[/v2/workflows/wf/describe_interface] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x122f07560>
-validate_api_key = <AsyncMock id='4866636640'>
+legacy_client = <function legacy_client.<locals>._make at 0x122d19b20>
+validate_api_key = <AsyncMock id='4869897056'>
 path = '/v2/workflows/wf/describe_interface'
 
     @pytest.mark.parametrize(
@@ -3310,8 +3310,8 @@ E        +  where 405 = <Response [405 Method Not Allowed]>.status_code
 tests/unit_tests/legacy/test_auth_v2_routes_by_route_match.py:139: AssertionError
 _ test_workspace_named_v2_describe_route_without_key_answers_like_legacy[/v2/workflows/wf/describe_workload] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x122f07d80>
-validate_api_key = <AsyncMock id='4866637312'>
+legacy_client = <function legacy_client.<locals>._make at 0x122d1ac00>
+validate_api_key = <AsyncMock id='4869897728'>
 path = '/v2/workflows/wf/describe_workload'
 
     @pytest.mark.parametrize(
@@ -3330,8 +3330,8 @@ E        +  where 405 = <Response [405 Method Not Allowed]>.status_code
 tests/unit_tests/legacy/test_auth_v2_routes_by_route_match.py:139: AssertionError
 ___________ test_v2_model_route_with_valid_bearer_reaches_the_route ____________
 
-legacy_client = <function legacy_client.<locals>._make at 0x122f07240>
-validate_api_key = <AsyncMock id='4752665840'>
+legacy_client = <function legacy_client.<locals>._make at 0x122d1ade0>
+validate_api_key = <AsyncMock id='4753911024'>
 
     def test_v2_model_route_with_valid_bearer_reaches_the_route(
         legacy_client, validate_api_key
@@ -3357,7 +3357,7 @@ tests/unit_tests/legacy/test_auth_v2_routes_by_route_match.py:181: AssertionErro
 _______ test_workflow_registration_whose_load_failed_joins_the_alias_row _______
 
 fake_stat = {}
-server_loop = (<_UnixSelectorEventLoop running=True closed=False debug=False>, <Thread(Thread-482 (run_forever), started daemon 6184497152)>)
+server_loop = (<_UnixSelectorEventLoop running=True closed=False debug=False>, <Thread(Thread-482 (run_forever), started daemon 6181105664)>)
 
     def test_workflow_registration_whose_load_failed_joins_the_alias_row(
         fake_stat, server_loop
@@ -3413,7 +3413,7 @@ E   ModuleNotFoundError: No module named 'roboflow_workflows'
 inference_server/workflows/host.py:25: ModuleNotFoundError
 ______ test_workflow_model_step_with_a_gaze_model_id_fails_as_deprecated _______
 
-legacy_client = <function legacy_client.<locals>._make at 0x123473560>
+legacy_client = <function legacy_client.<locals>._make at 0x12385cd60>
 platform_lookups = ['workflows/run']
 
     def test_workflow_model_step_with_a_gaze_model_id_fails_as_deprecated(
@@ -3456,7 +3456,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/legacy/test_gaze_model_id_feature_deprecated.py:338: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:01:17,368 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:22:03,899 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -3559,7 +3559,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 ____ test_workflow_step_serves_project_slugged_passthrough_by_its_task_type ____
 
-legacy_client = <function legacy_client.<locals>._make at 0x13e6f4e00>
+legacy_client = <function legacy_client.<locals>._make at 0x144a2bec0>
 fake_stat = {'passthrough/2': ('object-detection', 'infer')}
 
     def test_workflow_step_serves_project_slugged_passthrough_by_its_task_type(
@@ -3606,7 +3606,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/legacy/test_project_slugged_passthrough.py:124: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:01:22,444 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:22:09,306 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -3705,7 +3705,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_workflow_model_step_with_more_than_two_parts_is_refused_before_any_lookup[without_cache_auth] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x144e6ba60>
+legacy_client = <function legacy_client.<locals>._make at 0x145127e20>
 platform_lookups = ['workflows/run'], cache_auth = False
 
     def test_workflow_model_step_with_more_than_two_parts_is_refused_before_any_lookup(
@@ -3747,7 +3747,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/legacy/test_router_model_id_with_extra_parts.py:204: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:01:24,739 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:22:11,625 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -3846,7 +3846,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_workflow_model_step_with_more_than_two_parts_is_refused_before_any_lookup[with_cache_auth] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x144e2ab60>
+legacy_client = <function legacy_client.<locals>._make at 0x145125b20>
 platform_lookups = ['workflows/run'], cache_auth = True
 
     def test_workflow_model_step_with_more_than_two_parts_is_refused_before_any_lookup(
@@ -3888,7 +3888,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/legacy/test_router_model_id_with_extra_parts.py:204: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:01:24,745 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:22:11,632 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -3987,7 +3987,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _____________ test_hosted_route_matrix[/workflows/run-False-False] _____________
 
-reloaded_app = <function reloaded_app.<locals>._reload at 0x1473caac0>
+reloaded_app = <function reloaded_app.<locals>._reload at 0x1477cd080>
 lambda_flag = False, gcp_flag = False, path = '/workflows/run'
 
     @pytest.mark.parametrize(
@@ -4003,13 +4003,13 @@ lambda_flag = False, gcp_flag = False, path = '/workflows/run'
         visible = _expected(path, lambda_flag, gcp_flag)
 >       assert (path in route_paths(module.app)) is visible
 E       AssertionError: assert ('/workflows/run' in {'', '/_next/static', '/clear_cache', '/clip/compare', '/clip/embed_image', '/clip/embed_text', ...}) is True
-E        +  where {'', '/_next/static', '/clear_cache', '/clip/compare', '/clip/embed_image', '/clip/embed_text', ...} = route_paths(<fastapi.applications.FastAPI object at 0x1475a8690>)
-E        +    where <fastapi.applications.FastAPI object at 0x1475a8690> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
+E        +  where {'', '/_next/static', '/clear_cache', '/clip/compare', '/clip/embed_image', '/clip/embed_text', ...} = route_paths(<fastapi.applications.FastAPI object at 0x147acc690>)
+E        +    where <fastapi.applications.FastAPI object at 0x147acc690> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
 
 tests/unit_tests/test_app_routes.py:93: AssertionError
 _____________ test_hosted_route_matrix[/workflows/run-True-False] ______________
 
-reloaded_app = <function reloaded_app.<locals>._reload at 0x147b825c0>
+reloaded_app = <function reloaded_app.<locals>._reload at 0x146dbbf60>
 lambda_flag = True, gcp_flag = False, path = '/workflows/run'
 
     @pytest.mark.parametrize(
@@ -4025,13 +4025,13 @@ lambda_flag = True, gcp_flag = False, path = '/workflows/run'
         visible = _expected(path, lambda_flag, gcp_flag)
 >       assert (path in route_paths(module.app)) is visible
 E       AssertionError: assert ('/workflows/run' in {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...}) is True
-E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x147a04f50>)
-E        +    where <fastapi.applications.FastAPI object at 0x147a04f50> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
+E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x1485fcf50>)
+E        +    where <fastapi.applications.FastAPI object at 0x1485fcf50> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
 
 tests/unit_tests/test_app_routes.py:93: AssertionError
 _____________ test_hosted_route_matrix[/workflows/run-False-True] ______________
 
-reloaded_app = <function reloaded_app.<locals>._reload at 0x1473cbf60>
+reloaded_app = <function reloaded_app.<locals>._reload at 0x1477cfc40>
 lambda_flag = False, gcp_flag = True, path = '/workflows/run'
 
     @pytest.mark.parametrize(
@@ -4047,13 +4047,13 @@ lambda_flag = False, gcp_flag = True, path = '/workflows/run'
         visible = _expected(path, lambda_flag, gcp_flag)
 >       assert (path in route_paths(module.app)) is visible
 E       AssertionError: assert ('/workflows/run' in {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...}) is True
-E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x1461651d0>)
-E        +    where <fastapi.applications.FastAPI object at 0x1461651d0> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
+E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x146f351d0>)
+E        +    where <fastapi.applications.FastAPI object at 0x146f351d0> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
 
 tests/unit_tests/test_app_routes.py:93: AssertionError
 ______________ test_hosted_route_matrix[/workflows/run-True-True] ______________
 
-reloaded_app = <function reloaded_app.<locals>._reload at 0x148039620>
+reloaded_app = <function reloaded_app.<locals>._reload at 0x14863a160>
 lambda_flag = True, gcp_flag = True, path = '/workflows/run'
 
     @pytest.mark.parametrize(
@@ -4069,13 +4069,13 @@ lambda_flag = True, gcp_flag = True, path = '/workflows/run'
         visible = _expected(path, lambda_flag, gcp_flag)
 >       assert (path in route_paths(module.app)) is visible
 E       AssertionError: assert ('/workflows/run' in {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...}) is True
-E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x147a05450>)
-E        +    where <fastapi.applications.FastAPI object at 0x147a05450> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
+E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x1485fd450>)
+E        +    where <fastapi.applications.FastAPI object at 0x1485fd450> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
 
 tests/unit_tests/test_app_routes.py:93: AssertionError
 _______ test_hosted_route_matrix[/workflows/blocks/describe-False-False] _______
 
-reloaded_app = <function reloaded_app.<locals>._reload at 0x147dcb9c0>
+reloaded_app = <function reloaded_app.<locals>._reload at 0x147cbea20>
 lambda_flag = False, gcp_flag = False, path = '/workflows/blocks/describe'
 
     @pytest.mark.parametrize(
@@ -4091,13 +4091,13 @@ lambda_flag = False, gcp_flag = False, path = '/workflows/blocks/describe'
         visible = _expected(path, lambda_flag, gcp_flag)
 >       assert (path in route_paths(module.app)) is visible
 E       AssertionError: assert ('/workflows/blocks/describe' in {'', '/_next/static', '/clear_cache', '/clip/compare', '/clip/embed_image', '/clip/embed_text', ...}) is True
-E        +  where {'', '/_next/static', '/clear_cache', '/clip/compare', '/clip/embed_image', '/clip/embed_text', ...} = route_paths(<fastapi.applications.FastAPI object at 0x147a05310>)
-E        +    where <fastapi.applications.FastAPI object at 0x147a05310> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
+E        +  where {'', '/_next/static', '/clear_cache', '/clip/compare', '/clip/embed_image', '/clip/embed_text', ...} = route_paths(<fastapi.applications.FastAPI object at 0x1485fd310>)
+E        +    where <fastapi.applications.FastAPI object at 0x1485fd310> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
 
 tests/unit_tests/test_app_routes.py:93: AssertionError
 _______ test_hosted_route_matrix[/workflows/blocks/describe-True-False] ________
 
-reloaded_app = <function reloaded_app.<locals>._reload at 0x148066ac0>
+reloaded_app = <function reloaded_app.<locals>._reload at 0x14651e3e0>
 lambda_flag = True, gcp_flag = False, path = '/workflows/blocks/describe'
 
     @pytest.mark.parametrize(
@@ -4113,13 +4113,13 @@ lambda_flag = True, gcp_flag = False, path = '/workflows/blocks/describe'
         visible = _expected(path, lambda_flag, gcp_flag)
 >       assert (path in route_paths(module.app)) is visible
 E       AssertionError: assert ('/workflows/blocks/describe' in {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...}) is True
-E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x147a04910>)
-E        +    where <fastapi.applications.FastAPI object at 0x147a04910> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
+E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x1485fc910>)
+E        +    where <fastapi.applications.FastAPI object at 0x1485fc910> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
 
 tests/unit_tests/test_app_routes.py:93: AssertionError
 _______ test_hosted_route_matrix[/workflows/blocks/describe-False-True] ________
 
-reloaded_app = <function reloaded_app.<locals>._reload at 0x148020360>
+reloaded_app = <function reloaded_app.<locals>._reload at 0x146590720>
 lambda_flag = False, gcp_flag = True, path = '/workflows/blocks/describe'
 
     @pytest.mark.parametrize(
@@ -4135,13 +4135,13 @@ lambda_flag = False, gcp_flag = True, path = '/workflows/blocks/describe'
         visible = _expected(path, lambda_flag, gcp_flag)
 >       assert (path in route_paths(module.app)) is visible
 E       AssertionError: assert ('/workflows/blocks/describe' in {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...}) is True
-E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x147a05590>)
-E        +    where <fastapi.applications.FastAPI object at 0x147a05590> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
+E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x1485fd590>)
+E        +    where <fastapi.applications.FastAPI object at 0x1485fd590> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
 
 tests/unit_tests/test_app_routes.py:93: AssertionError
 ________ test_hosted_route_matrix[/workflows/blocks/describe-True-True] ________
 
-reloaded_app = <function reloaded_app.<locals>._reload at 0x147ddfe20>
+reloaded_app = <function reloaded_app.<locals>._reload at 0x1484f0360>
 lambda_flag = True, gcp_flag = True, path = '/workflows/blocks/describe'
 
     @pytest.mark.parametrize(
@@ -4157,15 +4157,15 @@ lambda_flag = True, gcp_flag = True, path = '/workflows/blocks/describe'
         visible = _expected(path, lambda_flag, gcp_flag)
 >       assert (path in route_paths(module.app)) is visible
 E       AssertionError: assert ('/workflows/blocks/describe' in {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...}) is True
-E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x147a05a90>)
-E        +    where <fastapi.applications.FastAPI object at 0x147a05a90> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
+E        +  where {'', '/_next/static', '/clip/compare', '/clip/embed_image', '/clip/embed_text', '/dashboard.html', ...} = route_paths(<fastapi.applications.FastAPI object at 0x1485fda90>)
+E        +    where <fastapi.applications.FastAPI object at 0x1485fda90> = <module 'inference_server.app' from '<inference>/inference_server/inference_server/app.py'>.app
 
 tests/unit_tests/test_app_routes.py:93: AssertionError
 _ test_no_route_lets_a_capability_marker_reach_the_gateway[ds/1:capabilities=image_embeddings;output_type=logits] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x1477a5800>
+legacy_client = <function legacy_client.<locals>._make at 0x148639080>
 fake_stat = {'ds/1:capabilities=image_embeddings;output_type=logits': ('classification', 'infer'), 'ds/1': ('classification', 'infer')}
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1470bc9f0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1465eb770>
 model_id = 'ds/1:capabilities=image_embeddings;output_type=logits'
 
     @pytest.mark.parametrize("model_id", POISONED_MODEL_IDS)
@@ -4210,17 +4210,17 @@ model_id = 'ds/1:capabilities=image_embeddings;output_type=logits'
 E       AssertionError: assert {'/clear_cach...e/stats', ...} == {'/clear_cach...e/stats', ...}
 E         
 E         Extra items in the right set:
-E         '/infer/workflows'
-E         '/{workspace_name}/workflows/{workflow_id}'
+E         '/{workspace_name}/workflows/{workflow_id}/describe_interface'
+E         '/workflows/definition/schema'
 E         '/workflows/run'
-E         '/infer/workflows/{workspace_name}/{workflow_id}'
+E         '/{workspace_name}/workflows/{workflow_id}'
 E         '/workflows/describe_workload'...
 E         
 E         ...Full output truncated, use '-vv' to show
 
 tests/unit_tests/test_capability_guard_sweep.py:284: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:01:58,259 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,716 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4260,7 +4260,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('clip/ViT-B-16', 'embed_images')
-2026-12-14 17:01:58,261 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,718 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4280,7 +4280,7 @@ Traceback (most recent call last):
   File "<venv>/lib/python3.13/site-packages/pydantic/main.py", line 1110, in __getattr__
     raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
 AttributeError: 'ClipTextEmbeddingRequest' object has no attribute 'image'
-2026-12-14 17:01:58,264 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,722 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4320,7 +4320,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('clip/ViT-B-16', 'embed_images')
-2026-12-14 17:01:58,266 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,724 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4364,7 +4364,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('perception-encoder/PE-Core-L14-336', 'embed_images')
-2026-12-14 17:01:58,268 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,726 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4388,7 +4388,7 @@ Traceback (most recent call last):
   File "<venv>/lib/python3.13/site-packages/pydantic/main.py", line 1110, in __getattr__
     raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
 AttributeError: 'PerceptionEncoderTextEmbeddingRequest' object has no attribute 'image'
-2026-12-14 17:01:58,270 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,727 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4432,7 +4432,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('perception-encoder/PE-Core-L14-336', 'embed_images')
-2026-12-14 17:01:58,272 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,730 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4483,7 +4483,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('doctr/default', 'infer')
-2026-12-14 17:01:58,274 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,732 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4534,7 +4534,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('easy_ocr/english_g2', 'infer')
-2026-12-14 17:01:58,276 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,734 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4586,7 +4586,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('trocr/trocr-base-printed', 'infer')
-2026-12-14 17:01:58,277 ERROR inference_server.legacy.errors: LookupError: pp-ocrv6-det/small - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:22:46,736 ERROR inference_server.legacy.errors: LookupError: pp-ocrv6-det/small - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -4663,7 +4663,7 @@ Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 305, in _fetch_and_map
     raise LookupError(str(exc)) from exc
 LookupError: pp-ocrv6-det/small - VISIT  FOR FURTHER SUPPORT
-2026-12-14 17:01:58,281 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,740 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4709,7 +4709,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('grounding_dino/default', 'infer')
-2026-12-14 17:01:58,286 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,746 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4760,7 +4760,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam/vit_h', 'embed')
-2026-12-14 17:01:58,288 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,748 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4811,7 +4811,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam/vit_h', 'embed')
-2026-12-14 17:01:58,290 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,750 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4862,7 +4862,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam2/hiera_large', 'embed')
-2026-12-14 17:01:58,292 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,753 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4905,7 +4905,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam2/hiera_large', 'embed')
-2026-12-14 17:01:58,294 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,755 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -4956,7 +4956,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam3/sam3_interactive', 'embed')
-2026-12-14 17:01:58,297 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,758 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -5781,9 +5781,9 @@ Traceback (most recent call last):
 KeyError: ('sam3/sam3_interactive', 'embed')
 _ test_no_route_lets_a_capability_marker_reach_the_gateway[ds/1:capabilities=image_embeddings:output_type=logits] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x1480677e0>
+legacy_client = <function legacy_client.<locals>._make at 0x1484f2660>
 fake_stat = {'ds/1:capabilities=image_embeddings:output_type=logits': ('classification', 'infer'), 'ds/1': ('classification', 'infer')}
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1470bce50>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14870be70>
 model_id = 'ds/1:capabilities=image_embeddings:output_type=logits'
 
     @pytest.mark.parametrize("model_id", POISONED_MODEL_IDS)
@@ -5828,17 +5828,17 @@ model_id = 'ds/1:capabilities=image_embeddings:output_type=logits'
 E       AssertionError: assert {'/clear_cach...e/stats', ...} == {'/clear_cach...e/stats', ...}
 E         
 E         Extra items in the right set:
-E         '/infer/workflows'
-E         '/{workspace_name}/workflows/{workflow_id}'
+E         '/{workspace_name}/workflows/{workflow_id}/describe_interface'
+E         '/workflows/definition/schema'
 E         '/workflows/run'
-E         '/infer/workflows/{workspace_name}/{workflow_id}'
+E         '/{workspace_name}/workflows/{workflow_id}'
 E         '/workflows/describe_workload'...
 E         
 E         ...Full output truncated, use '-vv' to show
 
 tests/unit_tests/test_capability_guard_sweep.py:284: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:01:58,323 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,787 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -5878,7 +5878,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('clip/ViT-B-16', 'embed_images')
-2026-12-14 17:01:58,325 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,789 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -5898,7 +5898,7 @@ Traceback (most recent call last):
   File "<venv>/lib/python3.13/site-packages/pydantic/main.py", line 1110, in __getattr__
     raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
 AttributeError: 'ClipTextEmbeddingRequest' object has no attribute 'image'
-2026-12-14 17:01:58,326 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,790 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -5938,7 +5938,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('clip/ViT-B-16', 'embed_images')
-2026-12-14 17:01:58,328 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,792 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -5982,7 +5982,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('perception-encoder/PE-Core-L14-336', 'embed_images')
-2026-12-14 17:01:58,330 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,795 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -6006,7 +6006,7 @@ Traceback (most recent call last):
   File "<venv>/lib/python3.13/site-packages/pydantic/main.py", line 1110, in __getattr__
     raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
 AttributeError: 'PerceptionEncoderTextEmbeddingRequest' object has no attribute 'image'
-2026-12-14 17:01:58,332 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,796 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -6050,7 +6050,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('perception-encoder/PE-Core-L14-336', 'embed_images')
-2026-12-14 17:01:58,334 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,798 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -6101,7 +6101,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('doctr/default', 'infer')
-2026-12-14 17:01:58,335 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,800 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -6152,7 +6152,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('easy_ocr/english_g2', 'infer')
-2026-12-14 17:01:58,337 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,802 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -6204,7 +6204,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('trocr/trocr-base-printed', 'infer')
-2026-12-14 17:01:58,339 ERROR inference_server.legacy.errors: LookupError: pp-ocrv6-det/small - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:22:46,805 ERROR inference_server.legacy.errors: LookupError: pp-ocrv6-det/small - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -6281,7 +6281,7 @@ Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 305, in _fetch_and_map
     raise LookupError(str(exc)) from exc
 LookupError: pp-ocrv6-det/small - VISIT  FOR FURTHER SUPPORT
-2026-12-14 17:01:58,343 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,809 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -6327,7 +6327,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('grounding_dino/default', 'infer')
-2026-12-14 17:01:58,347 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,814 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -6378,7 +6378,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam/vit_h', 'embed')
-2026-12-14 17:01:58,351 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,818 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -6429,7 +6429,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam/vit_h', 'embed')
-2026-12-14 17:01:58,353 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,820 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -6480,7 +6480,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam2/hiera_large', 'embed')
-2026-12-14 17:01:58,355 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,822 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -6523,7 +6523,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam2/hiera_large', 'embed')
-2026-12-14 17:01:58,357 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,824 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -6574,7 +6574,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam3/sam3_interactive', 'embed')
-2026-12-14 17:01:58,360 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,827 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7399,9 +7399,9 @@ Traceback (most recent call last):
 KeyError: ('sam3/sam3_interactive', 'embed')
 _ test_no_route_lets_a_capability_marker_reach_the_gateway[ds/1:b:capabilities=image_embeddings] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x1477a4c20>
+legacy_client = <function legacy_client.<locals>._make at 0x14790e340>
 fake_stat = {'ds/1:b:capabilities=image_embeddings': ('classification', 'infer'), 'ds/1': ('classification', 'infer')}
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1481d5be0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1485790f0>
 model_id = 'ds/1:b:capabilities=image_embeddings'
 
     @pytest.mark.parametrize("model_id", POISONED_MODEL_IDS)
@@ -7446,17 +7446,17 @@ model_id = 'ds/1:b:capabilities=image_embeddings'
 E       AssertionError: assert {'/clear_cach...e/stats', ...} == {'/clear_cach...e/stats', ...}
 E         
 E         Extra items in the right set:
-E         '/infer/workflows'
-E         '/{workspace_name}/workflows/{workflow_id}'
+E         '/{workspace_name}/workflows/{workflow_id}/describe_interface'
+E         '/workflows/definition/schema'
 E         '/workflows/run'
-E         '/infer/workflows/{workspace_name}/{workflow_id}'
+E         '/{workspace_name}/workflows/{workflow_id}'
 E         '/workflows/describe_workload'...
 E         
 E         ...Full output truncated, use '-vv' to show
 
 tests/unit_tests/test_capability_guard_sweep.py:284: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:01:58,385 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,855 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7496,7 +7496,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('clip/ViT-B-16', 'embed_images')
-2026-12-14 17:01:58,387 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,857 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7516,7 +7516,7 @@ Traceback (most recent call last):
   File "<venv>/lib/python3.13/site-packages/pydantic/main.py", line 1110, in __getattr__
     raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
 AttributeError: 'ClipTextEmbeddingRequest' object has no attribute 'image'
-2026-12-14 17:01:58,389 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,858 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7556,7 +7556,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('clip/ViT-B-16', 'embed_images')
-2026-12-14 17:01:58,390 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,860 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7600,7 +7600,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('perception-encoder/PE-Core-L14-336', 'embed_images')
-2026-12-14 17:01:58,392 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,862 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7624,7 +7624,7 @@ Traceback (most recent call last):
   File "<venv>/lib/python3.13/site-packages/pydantic/main.py", line 1110, in __getattr__
     raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
 AttributeError: 'PerceptionEncoderTextEmbeddingRequest' object has no attribute 'image'
-2026-12-14 17:01:58,394 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,864 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7668,7 +7668,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('perception-encoder/PE-Core-L14-336', 'embed_images')
-2026-12-14 17:01:58,396 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,866 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7719,7 +7719,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('doctr/default', 'infer')
-2026-12-14 17:01:58,397 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,868 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7770,7 +7770,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('easy_ocr/english_g2', 'infer')
-2026-12-14 17:01:58,399 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,872 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7822,7 +7822,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('trocr/trocr-base-printed', 'infer')
-2026-12-14 17:01:58,401 ERROR inference_server.legacy.errors: LookupError: pp-ocrv6-det/small - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:22:46,875 ERROR inference_server.legacy.errors: LookupError: pp-ocrv6-det/small - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -7899,7 +7899,7 @@ Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 305, in _fetch_and_map
     raise LookupError(str(exc)) from exc
 LookupError: pp-ocrv6-det/small - VISIT  FOR FURTHER SUPPORT
-2026-12-14 17:01:58,405 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,878 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7945,7 +7945,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('grounding_dino/default', 'infer')
-2026-12-14 17:01:58,410 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,883 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -7996,7 +7996,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam/vit_h', 'embed')
-2026-12-14 17:01:58,412 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,885 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -8047,7 +8047,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam/vit_h', 'embed')
-2026-12-14 17:01:58,414 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,888 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -8098,7 +8098,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam2/hiera_large', 'embed')
-2026-12-14 17:01:58,416 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,890 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -8141,7 +8141,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam2/hiera_large', 'embed')
-2026-12-14 17:01:58,418 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,892 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -8192,7 +8192,7 @@ Traceback (most recent call last):
     value = self.predictions[(model_id, action)]
             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
 KeyError: ('sam3/sam3_interactive', 'embed')
-2026-12-14 17:01:58,421 ERROR inference_server.legacy.errors: Unhandled legacy route error
+2026-12-14 17:22:46,896 ERROR inference_server.legacy.errors: Unhandled legacy route error
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/legacy/errors.py", line 460, in wrapper
     return await fn(*args, **kwargs)
@@ -9127,8 +9127,8 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-tmp_path = PosixPath('<tmp>/pytest/pytest-32/test_body_limit_applies_when_o1')
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1478a6510>
+tmp_path = PosixPath('<tmp>/pytest/pytest-38/test_body_limit_applies_when_o1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x147bf7930>
 
     def test_body_limit_applies_when_only_streams_are_enabled(tmp_path, monkeypatch):
         from unittest.mock import AsyncMock
@@ -9248,8 +9248,8 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-legacy_client = <function legacy_client.<locals>._make at 0x146a63420>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14772a270>
+legacy_client = <function legacy_client.<locals>._make at 0x146271260>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x119b22ac0>
 
     def test_predefined_workflow_sets_workflow_id_header(legacy_client, monkeypatch):
 >       monkeypatch.setattr(
@@ -9295,7 +9295,7 @@ E                   ImportError: import error in inference_server.workflows: No 
 ../../../imm-venv/lib/python3.13/site-packages/_pytest/monkeypatch.py:88: ImportError
 _____________________ test_workflow_model_load_is_reported _____________________
 
-legacy_client = <function legacy_client.<locals>._make at 0x146a6a660>
+legacy_client = <function legacy_client.<locals>._make at 0x146273ec0>
 fake_stat = {'ds/1': ('object-detection', 'infer')}
 
     def test_workflow_model_load_is_reported(legacy_client, fake_stat):
@@ -9317,7 +9317,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/test_headers.py:331: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:10,829 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:05,125 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -9365,7 +9365,7 @@ Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 305, in _fetch_and_map
     raise LookupError(str(exc)) from exc
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
-2026-12-14 17:03:10,831 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:05,128 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -9512,7 +9512,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_workflow_step_load_failure_is_answered_by_its_cause[error0-401-ClientCausedStepExecutionError-UnauthorizedModelAccessError-message0] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x14757ccc0>
+legacy_client = <function legacy_client.<locals>._make at 0x14790db20>
 fake_stat = {'ds/1': ('object-detection', 'infer')}
 error = UnauthorizedModelAccessError('denied'), status = 401
 error_type = 'ClientCausedStepExecutionError'
@@ -9587,7 +9587,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/test_headers.py:770: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:12,921 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:07,187 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -9686,7 +9686,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_workflow_step_load_failure_is_answered_by_its_cause[error1-402-ClientCausedStepExecutionError-PaymentRequiredModelAccessError-Not enough credits to execute step det. Verify your workspace billing page. Details: no credits] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x1473cdda0>
+legacy_client = <function legacy_client.<locals>._make at 0x14790cd60>
 fake_stat = {'ds/1': ('object-detection', 'infer')}
 error = PaymentRequiredModelAccessError('no credits'), status = 402
 error_type = 'ClientCausedStepExecutionError'
@@ -9761,7 +9761,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/test_headers.py:770: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:12,934 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:07,200 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -9860,7 +9860,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_workflow_step_load_failure_is_answered_by_its_cause[error2-404-ClientCausedStepExecutionError-ModelNotFoundError-message2] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x14757fc40>
+legacy_client = <function legacy_client.<locals>._make at 0x146c3a980>
 fake_stat = {'ds/1': ('object-detection', 'infer')}
 error = ModelNotFoundError('missing'), status = 404
 error_type = 'ClientCausedStepExecutionError'
@@ -9939,7 +9939,7 @@ E         + Requested Roboflow resource not found. Make sure that workspace, pro
 
 tests/unit_tests/test_headers.py:772: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:12,945 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:07,224 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -10038,7 +10038,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_workflow_step_load_failure_is_answered_by_its_cause[error3-507-RuntimeLimitsCausedStepExecutionError-ModelPackageRestrictedError-message3] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x14803a0c0>
+legacy_client = <function legacy_client.<locals>._make at 0x146c39760>
 fake_stat = {'ds/1': ('object-detection', 'infer')}
 error = ModelPackageRestrictedError('too big'), status = 507
 error_type = 'RuntimeLimitsCausedStepExecutionError'
@@ -10113,7 +10113,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/test_headers.py:770: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:12,956 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:07,245 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -10212,7 +10212,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_workflow_step_load_failure_is_answered_by_its_cause[error4-500-StepExecutionError-NoModelPackagesAvailableError-no package] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x147a037e0>
+legacy_client = <function legacy_client.<locals>._make at 0x14790c0e0>
 fake_stat = {'ds/1': ('object-detection', 'infer')}
 error = NoModelPackagesAvailableError('no package'), status = 500
 error_type = 'StepExecutionError'
@@ -10286,7 +10286,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/test_headers.py:770: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:12,968 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:07,264 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -10385,7 +10385,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_workflow_step_load_failure_is_answered_by_its_cause[error5-500-StepExecutionError-ValueError-unsafe id] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x1473cf6a0>
+legacy_client = <function legacy_client.<locals>._make at 0x14790db20>
 fake_stat = {'ds/1': ('object-detection', 'infer')}
 error = ValueError('unsafe id'), status = 500, error_type = 'StepExecutionError'
 inner_error_type = 'ValueError', message = 'unsafe id'
@@ -10458,7 +10458,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/test_headers.py:770: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:12,979 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:07,277 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -10557,7 +10557,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 __ test_workflow_step_load_failure_without_a_description_is_a_broken_package ___
 
-legacy_client = <function legacy_client.<locals>._make at 0x1473cfe20>
+legacy_client = <function legacy_client.<locals>._make at 0x14790d3a0>
 fake_stat = {'ds/1': ('object-detection', 'infer')}
 
     def test_workflow_step_load_failure_without_a_description_is_a_broken_package(
@@ -10575,7 +10575,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/test_headers.py:787: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:12,990 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:07,289 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -10674,7 +10674,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 ___________ test_server_exposes_every_legacy_route_or_allowlists_it ____________
 
-tmp_path = PosixPath('<tmp>/pytest/pytest-32/test_server_exposes_every_lega0')
+tmp_path = PosixPath('<tmp>/pytest/pytest-38/test_server_exposes_every_lega0')
 
     def test_server_exposes_every_legacy_route_or_allowlists_it(tmp_path: Path) -> None:
         server_dump = tmp_path / "server_openapi_paths.json"
@@ -10732,8 +10732,8 @@ E        +  where 1 = CompletedProcess(args=['<venv>/bin/python', '<tmp>/...ws.c
 tests/unit_tests/test_openapi_parity.py:48: AssertionError
 ________ test_workflow_definition_fetch_answers_internal_error[error0] _________
 
-legacy_client = <function legacy_client.<locals>._make at 0x1475ca840>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x146618360>
+legacy_client = <function legacy_client.<locals>._make at 0x147346840>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x146ce3380>
 error = TooManyRedirects('Exceeded 30 redirects.')
 
     @pytest.mark.parametrize("error", OTHER_TRANSPORT_FAILURES)
@@ -10754,8 +10754,8 @@ E        +  where 405 = <Response [405 Method Not Allowed]>.status_code
 tests/unit_tests/test_platform_transport_failures.py:77: AssertionError
 ________ test_workflow_definition_fetch_answers_internal_error[error1] _________
 
-legacy_client = <function legacy_client.<locals>._make at 0x14751e160>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14661ba80>
+legacy_client = <function legacy_client.<locals>._make at 0x1473e9300>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x146ce2120>
 error = ContentDecodingError('Received response with bad content')
 
     @pytest.mark.parametrize("error", OTHER_TRANSPORT_FAILURES)
@@ -10776,8 +10776,8 @@ E        +  where 405 = <Response [405 Method Not Allowed]>.status_code
 tests/unit_tests/test_platform_transport_failures.py:77: AssertionError
 _ test_workflow_definition_fetch_still_answers_unreachable_on_connection_error _
 
-legacy_client = <function legacy_client.<locals>._make at 0x14751ccc0>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x144d7b9a0>
+legacy_client = <function legacy_client.<locals>._make at 0x1473e8cc0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x146ce23c0>
 
     def test_workflow_definition_fetch_still_answers_unreachable_on_connection_error(
         legacy_client, monkeypatch
@@ -10798,8 +10798,8 @@ E        +  where 405 = <Response [405 Method Not Allowed]>.status_code
 tests/unit_tests/test_platform_transport_failures.py:92: AssertionError
 ______ test_two_model_steps_give_a_model_row_each_plus_the_workflow_rows _______
 
-usage_client = <function legacy_client.<locals>._make at 0x149293060>
-usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x14628ab10>
+usage_client = <function legacy_client.<locals>._make at 0x146c1f240>
+usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x147f7c470>
 fake_stat = {'ds/1': ('object-detection', 'infer', 'yolov8', 'yolov8-n'), 'ds/2': ('object-detection', 'infer', 'yolov8', 'yolov8-n')}
 
     def test_two_model_steps_give_a_model_row_each_plus_the_workflow_rows(
@@ -10816,7 +10816,7 @@ fake_stat = {'ds/1': ('object-detection', 'infer', 'yolov8', 'yolov8-n'), 'ds/2'
 tests/unit_tests/usage/test_no_secondary_rows.py:170: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-client = <starlette.testclient.TestClient object at 0x147d49b70>
+client = <starlette.testclient.TestClient object at 0x148417850>
 specification = {'version': '1.0', 'inputs': [{'type': 'WorkflowImage', 'name': 'image'}], 'steps': [{'type': 'roboflow_core/roboflow_...ector': '$steps.first.predictions'}, {'type': 'JsonField', 'name': 'second', 'selector': '$steps.second.predictions'}]}
 inputs = {'image': [{'type': 'base64', 'value': '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHB...pOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD5/ooooA//2Q=='}]}
 
@@ -10832,7 +10832,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/usage/test_no_secondary_rows.py:139: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:52,635 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:48,481 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -10931,8 +10931,8 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _____ test_two_steps_running_one_model_record_one_model_row_increment_each _____
 
-usage_client = <function legacy_client.<locals>._make at 0x1460b4360>
-usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x146dafad0>
+usage_client = <function legacy_client.<locals>._make at 0x14925cea0>
+usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x148958590>
 fake_stat = {'ds/1': ('object-detection', 'infer', 'yolov8', 'yolov8-n')}
 
     def test_two_steps_running_one_model_record_one_model_row_increment_each(
@@ -10949,7 +10949,7 @@ fake_stat = {'ds/1': ('object-detection', 'infer', 'yolov8', 'yolov8-n')}
 tests/unit_tests/usage/test_no_secondary_rows.py:224: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-client = <starlette.testclient.TestClient object at 0x147d48670>
+client = <starlette.testclient.TestClient object at 0x148414910>
 specification = {'version': '1.0', 'inputs': [{'type': 'WorkflowImage', 'name': 'image'}], 'steps': [{'type': 'roboflow_core/roboflow_...ector': '$steps.first.predictions'}, {'type': 'JsonField', 'name': 'second', 'selector': '$steps.second.predictions'}]}
 inputs = {'image': {'type': 'base64', 'value': '/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBw...kpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD5/ooooA//2Q=='}}
 
@@ -10965,7 +10965,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/usage/test_no_secondary_rows.py:139: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:52,642 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:48,489 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -11064,8 +11064,8 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 ______ test_parallel_custom_python_blocks_give_a_workflow_block_row_each _______
 
-usage_client = <function legacy_client.<locals>._make at 0x1460b5620>
-usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x14891b770>
+usage_client = <function legacy_client.<locals>._make at 0x1489ab380>
+usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x148eb0fb0>
 
     def test_parallel_custom_python_blocks_give_a_workflow_block_row_each(
         usage_client, usage_collector
@@ -11081,7 +11081,7 @@ usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 
 tests/unit_tests/usage/test_no_secondary_rows.py:244: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-client = <starlette.testclient.TestClient object at 0x147715b70>
+client = <starlette.testclient.TestClient object at 0x1479426d0>
 specification = {'version': '1.0', 'inputs': [{'type': 'WorkflowParameter', 'name': 'x'}], 'dynamic_blocks_definitions': [{'type': 'Dy...{'type': 'Slow', 'name': 'slow', 'value': '$inputs.x'}, {'type': 'Quick', 'name': 'quick', 'value': '$inputs.x'}], ...}
 inputs = {'x': 3}
 
@@ -11097,7 +11097,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/usage/test_no_secondary_rows.py:139: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:52,648 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:48,496 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -11196,8 +11196,8 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _________________ test_block_owned_model_run_gives_a_model_row _________________
 
-usage_client = <function legacy_client.<locals>._make at 0x1460b4b80>
-usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x14891b170>
+usage_client = <function legacy_client.<locals>._make at 0x1489aa160>
+usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x14855a7b0>
 
     def test_block_owned_model_run_gives_a_model_row(usage_client, usage_collector):
         client = usage_client(FakeGateway())
@@ -11218,7 +11218,7 @@ usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 
 tests/unit_tests/usage/test_no_secondary_rows.py:288: 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-client = <starlette.testclient.TestClient object at 0x147df8590>
+client = <starlette.testclient.TestClient object at 0x148fd7230>
 specification = {'version': '1.0', 'inputs': [{'type': 'WorkflowParameter', 'name': 'x'}], 'dynamic_blocks_definitions': [{'type': 'Dy...e},\n    )\n", 'run_function_name': 'run'}}], 'steps': [{'type': 'Video', 'name': 'video', 'value': '$inputs.x'}], ...}
 inputs = {'x': 3}
 
@@ -11234,7 +11234,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/usage/test_no_secondary_rows.py:139: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:52,654 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:48,502 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -11333,8 +11333,8 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_workflow_route_request_row_keeps_the_server_service_identity[/workflows/run] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x146cc8680>
-collector = <inference_server.usage.collector.UsageCollector object at 0x1478c3dd0>
+legacy_client = <function legacy_client.<locals>._make at 0x1494fb100>
+collector = <inference_server.usage.collector.UsageCollector object at 0x148f328d0>
 path = '/workflows/run'
 
     @pytest.mark.parametrize("path", ["/workflows/run", "/infer/workflows"])
@@ -11355,7 +11355,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/usage/test_request_row_service_identity.py:112: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:54,448 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:50,270 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -11454,8 +11454,8 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_workflow_route_request_row_keeps_the_server_service_identity[/infer/workflows] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x1490fa980>
-collector = <inference_server.usage.collector.UsageCollector object at 0x1478c37d0>
+legacy_client = <function legacy_client.<locals>._make at 0x1494f93a0>
+collector = <inference_server.usage.collector.UsageCollector object at 0x148f33410>
 path = '/infer/workflows'
 
     @pytest.mark.parametrize("path", ["/workflows/run", "/infer/workflows"])
@@ -11476,7 +11476,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/usage/test_request_row_service_identity.py:112: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:54,454 ERROR inference_server.legacy.errors: LookupError: infer/workflows - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:50,276 ERROR inference_server.legacy.errors: LookupError: infer/workflows - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -11575,8 +11575,8 @@ Traceback (most recent call last):
 LookupError: infer/workflows - VISIT  FOR FURTHER SUPPORT
 _ test_inline_run_request_row_carries_the_steps_of_the_specification[/workflows/run] _
 
-usage_client = <function legacy_client.<locals>._make at 0x1465d4ea0>
-usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x148723bf0>
+usage_client = <function legacy_client.<locals>._make at 0x147a1a3e0>
+usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x148a36750>
 path = '/workflows/run'
 
     @pytest.mark.parametrize("path", INLINE_PATHS)
@@ -11594,7 +11594,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/usage/test_workflow_run_request_row_details.py:71: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:54,857 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:50,683 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -11693,8 +11693,8 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_inline_run_request_row_carries_the_steps_of_the_specification[/infer/workflows] _
 
-usage_client = <function legacy_client.<locals>._make at 0x1475b3380>
-usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x148809430>
+usage_client = <function legacy_client.<locals>._make at 0x147a1a7a0>
+usage_collector = <tests.unit_tests.usage.conftest.FakeUsageCollector object at 0x148a36f90>
 path = '/infer/workflows'
 
     @pytest.mark.parametrize("path", INLINE_PATHS)
@@ -11712,7 +11712,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/usage/test_workflow_run_request_row_details.py:71: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:54,862 ERROR inference_server.legacy.errors: LookupError: infer/workflows - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:50,688 ERROR inference_server.legacy.errors: LookupError: infer/workflows - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -11811,8 +11811,8 @@ Traceback (most recent call last):
 LookupError: infer/workflows - VISIT  FOR FURTHER SUPPORT
 _________ test_air_gapped_describe_reports_availability_per_block[get] _________
 
-legacy_client = <function legacy_client.<locals>._make at 0x1466d1120>
-cache_roots = (PosixPath('<tmp>/pytest/pytest-32/test_air_gapped_descr.../folders/l8/<tmp>/pytest/pytest-32/test_air_gapped_describe_repor0/models_home'))
+legacy_client = <function legacy_client.<locals>._make at 0x148fb9800>
+cache_roots = (PosixPath('<tmp>/pytest/pytest-38/test_air_gapped_describe_repor0/models_home'))
 method = 'get'
 
     @pytest.mark.parametrize("method", ["get", "post"])
@@ -11831,8 +11831,8 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 tests/unit_tests/workflows/test_air_gapped_describe.py:68: AssertionError
 ________ test_air_gapped_describe_reports_availability_per_block[post] _________
 
-legacy_client = <function legacy_client.<locals>._make at 0x14751eca0>
-cache_roots = (PosixPath('<tmp>/pytest/pytest-32/test_air_gapped_descr.../folders/l8/<tmp>/pytest/pytest-32/test_air_gapped_describe_repor1/models_home'))
+legacy_client = <function legacy_client.<locals>._make at 0x148fb8c20>
+cache_roots = (PosixPath('<tmp>/pytest/pytest-38/test_air_gapped_describe_repor1/models_home'))
 method = 'post'
 
     @pytest.mark.parametrize("method", ["get", "post"])
@@ -11851,8 +11851,8 @@ E        +  where 405 = <Response [405 Method Not Allowed]>.status_code
 tests/unit_tests/workflows/test_air_gapped_describe.py:68: AssertionError
 ______ test_air_gapped_describe_carries_the_model_requirements_of_a_block ______
 
-legacy_client = <function legacy_client.<locals>._make at 0x148390040>
-cache_roots = (PosixPath('<tmp>/pytest/pytest-32/test_air_gapped_descr.../folders/l8/<tmp>/pytest/pytest-32/test_air_gapped_describe_carri0/models_home'))
+legacy_client = <function legacy_client.<locals>._make at 0x146c163e0>
+cache_roots = (PosixPath('<tmp>/pytest/pytest-38/test_air_gapped_describe_carri0/models_home'))
 
     def test_air_gapped_describe_carries_the_model_requirements_of_a_block(
         legacy_client, cache_roots
@@ -11880,7 +11880,7 @@ tests/unit_tests/workflows/test_air_gapped_describe.py:30: in _air_gapped_info
                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-self = <json.decoder.JSONDecoder object at 0x105d90c20>
+self = <json.decoder.JSONDecoder object at 0x1060e4c20>
 s = '<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initia...\\"rel\\":\\"icon\\",\\"href\\":\\"/static/icon.png\\"}],[\\"$\\",\\"$L12\\",\\"4\\",{}]]\\n"])</script></body></html>'
 idx = 0
 
@@ -11902,8 +11902,8 @@ E           json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char
 /opt/homebrew/Cellar/python@3.13/3.13.4/Frameworks/Python.framework/Versions/3.13/lib/python3.13/json/decoder.py:363: JSONDecodeError
 ____ test_air_gapped_describe_leaves_the_response_alone_when_not_requested _____
 
-legacy_client = <function legacy_client.<locals>._make at 0x1481472e0>
-cache_roots = (PosixPath('<tmp>/pytest/pytest-32/test_air_gapped_descr.../folders/l8/<tmp>/pytest/pytest-32/test_air_gapped_describe_leave0/models_home'))
+legacy_client = <function legacy_client.<locals>._make at 0x147a19c60>
+cache_roots = (PosixPath('<tmp>/pytest/pytest-38/test_air_gapped_describe_leave0/models_home'))
 
     def test_air_gapped_describe_leaves_the_response_alone_when_not_requested(
         legacy_client, cache_roots
@@ -11920,9 +11920,9 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 tests/unit_tests/workflows/test_air_gapped_describe.py:101: AssertionError
 _______ test_air_gapped_describe_is_ignored_when_the_builder_is_disabled _______
 
-legacy_client = <function legacy_client.<locals>._make at 0x1466d3ec0>
-cache_roots = (PosixPath('<tmp>/pytest/pytest-32/test_air_gapped_descr.../folders/l8/<tmp>/pytest/pytest-32/test_air_gapped_describe_is_ig0/models_home'))
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1477c23c0>
+legacy_client = <function legacy_client.<locals>._make at 0x1471f19e0>
+cache_roots = (PosixPath('<tmp>/pytest/pytest-38/test_air_gapped_describe_is_ig0/models_home'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1486f1d30>
 
     def test_air_gapped_describe_is_ignored_when_the_builder_is_disabled(
         legacy_client, cache_roots, monkeypatch
@@ -11940,8 +11940,8 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 tests/unit_tests/workflows/test_air_gapped_describe.py:114: AssertionError
 ____ test_air_gapped_describe_sees_a_variant_in_the_inference_models_layout ____
 
-legacy_client = <function legacy_client.<locals>._make at 0x1465d4720>
-cache_roots = (PosixPath('<tmp>/pytest/pytest-32/test_air_gapped_descr.../folders/l8/<tmp>/pytest/pytest-32/test_air_gapped_describe_sees_0/models_home'))
+legacy_client = <function legacy_client.<locals>._make at 0x146c17920>
+cache_roots = (PosixPath('<tmp>/pytest/pytest-38/test_air_gapped_describe_sees_0/models_home'))
 
     def test_air_gapped_describe_sees_a_variant_in_the_inference_models_layout(
         legacy_client, cache_roots
@@ -11971,7 +11971,7 @@ tests/unit_tests/workflows/test_air_gapped_describe.py:30: in _air_gapped_info
                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-self = <json.decoder.JSONDecoder object at 0x105d90c20>
+self = <json.decoder.JSONDecoder object at 0x1060e4c20>
 s = '<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initia...\\"rel\\":\\"icon\\",\\"href\\":\\"/static/icon.png\\"}],[\\"$\\",\\"$L12\\",\\"4\\",{}]]\\n"])</script></body></html>'
 idx = 0
 
@@ -11993,8 +11993,8 @@ E           json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char
 /opt/homebrew/Cellar/python@3.13/3.13.4/Frameworks/Python.framework/Versions/3.13/lib/python3.13/json/decoder.py:363: JSONDecodeError
 ______ test_air_gapped_describe_sees_a_variant_in_the_traditional_layout _______
 
-legacy_client = <function legacy_client.<locals>._make at 0x1466d0ae0>
-cache_roots = (PosixPath('<tmp>/pytest/pytest-32/test_air_gapped_descr.../folders/l8/<tmp>/pytest/pytest-32/test_air_gapped_describe_sees_1/models_home'))
+legacy_client = <function legacy_client.<locals>._make at 0x1471f3e20>
+cache_roots = (PosixPath('<tmp>/pytest/pytest-38/test_air_gapped_describe_sees_1/models_home'))
 
     def test_air_gapped_describe_sees_a_variant_in_the_traditional_layout(
         legacy_client, cache_roots
@@ -12024,7 +12024,7 @@ tests/unit_tests/workflows/test_air_gapped_describe.py:30: in _air_gapped_info
                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 
-self = <json.decoder.JSONDecoder object at 0x105d90c20>
+self = <json.decoder.JSONDecoder object at 0x1060e4c20>
 s = '<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initia...\\"rel\\":\\"icon\\",\\"href\\":\\"/static/icon.png\\"}],[\\"$\\",\\"$L12\\",\\"4\\",{}]]\\n"])</script></body></html>'
 idx = 0
 
@@ -12046,7 +12046,7 @@ E           json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char
 /opt/homebrew/Cellar/python@3.13/3.13.4/Frameworks/Python.framework/Versions/3.13/lib/python3.13/json/decoder.py:363: JSONDecodeError
 _ test_weights_provider_headers_follow_the_hosted_platform_flags[False-False-flag_headers0] _
 
-platform_flags = <function platform_flags.<locals>.set_flags at 0x1466d09a0>
+platform_flags = <function platform_flags.<locals>.set_flags at 0x147a19260>
 gcp_serverless = False, enforce_credits_verification = False, flag_headers = {}
 
     @pytest.mark.parametrize(
@@ -12119,7 +12119,7 @@ E   ModuleNotFoundError: No module named 'roboflow_workflows'
 inference_server/workflows/host.py:25: ModuleNotFoundError
 _ test_weights_provider_headers_follow_the_hosted_platform_flags[True-False-flag_headers1] _
 
-platform_flags = <function platform_flags.<locals>.set_flags at 0x1466d3ec0>
+platform_flags = <function platform_flags.<locals>.set_flags at 0x147a19940>
 gcp_serverless = True, enforce_credits_verification = False
 flag_headers = {'x-enforce-internal-artefacts-urls': 'true'}
 
@@ -12193,7 +12193,7 @@ E   ModuleNotFoundError: No module named 'roboflow_workflows'
 inference_server/workflows/host.py:25: ModuleNotFoundError
 _ test_weights_provider_headers_follow_the_hosted_platform_flags[False-True-flag_headers2] _
 
-platform_flags = <function platform_flags.<locals>.set_flags at 0x1465d65c0>
+platform_flags = <function platform_flags.<locals>.set_flags at 0x146c176a0>
 gcp_serverless = False, enforce_credits_verification = True
 flag_headers = {'x-enforce-credits-verification': 'true'}
 
@@ -12267,7 +12267,7 @@ E   ModuleNotFoundError: No module named 'roboflow_workflows'
 inference_server/workflows/host.py:25: ModuleNotFoundError
 _ test_weights_provider_headers_follow_the_hosted_platform_flags[True-True-flag_headers3] _
 
-platform_flags = <function platform_flags.<locals>.set_flags at 0x1481472e0>
+platform_flags = <function platform_flags.<locals>.set_flags at 0x148fbb740>
 gcp_serverless = True, enforce_credits_verification = True
 flag_headers = {'x-enforce-internal-artefacts-urls': 'true', 'x-enforce-credits-verification': 'true'}
 
@@ -12341,7 +12341,7 @@ E   ModuleNotFoundError: No module named 'roboflow_workflows'
 inference_server/workflows/host.py:25: ModuleNotFoundError
 ____ test_weights_provider_headers_skip_credits_for_uncounted_service_calls ____
 
-platform_flags = <function platform_flags.<locals>.set_flags at 0x146cca200>
+platform_flags = <function platform_flags.<locals>.set_flags at 0x148fb8860>
 
     def test_weights_provider_headers_skip_credits_for_uncounted_service_calls(
         platform_flags,
@@ -12397,8 +12397,8 @@ E   ModuleNotFoundError: No module named 'roboflow_workflows'
 inference_server/workflows/host.py:25: ModuleNotFoundError
 _ test_video_block_weights_load_sends_the_hosted_platform_headers[segment_anything2_video.v1-SegmentAnything2VideoBlockV1-sam2video/small] _
 
-platform_flags = <function platform_flags.<locals>.set_flags at 0x148c0f6a0>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x147383d20>
+platform_flags = <function platform_flags.<locals>.set_flags at 0x147ff2340>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14796ef20>
 block_module = 'segment_anything2_video.v1'
 block_class = 'SegmentAnything2VideoBlockV1', model_id = 'sam2video/small'
 
@@ -12436,8 +12436,8 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/workflows/test_video_blocks_weights_provider_headers.py:118: ModuleNotFoundError
 _ test_video_block_weights_load_sends_the_hosted_platform_headers[segment_anything2_video.v1_tensor-SegmentAnything2VideoBlockV1-sam2video/small] _
 
-platform_flags = <function platform_flags.<locals>.set_flags at 0x148c0f9c0>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x147381a90>
+platform_flags = <function platform_flags.<locals>.set_flags at 0x147ff0540>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14796f9a0>
 block_module = 'segment_anything2_video.v1_tensor'
 block_class = 'SegmentAnything2VideoBlockV1', model_id = 'sam2video/small'
 
@@ -12475,8 +12475,8 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/workflows/test_video_blocks_weights_provider_headers.py:118: ModuleNotFoundError
 _ test_video_block_weights_load_sends_the_hosted_platform_headers[segment_anything3_video.v1-SegmentAnything3VideoBlockV1-sam3video/sam3_final] _
 
-platform_flags = <function platform_flags.<locals>.set_flags at 0x148c0c720>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x147380e50>
+platform_flags = <function platform_flags.<locals>.set_flags at 0x147ff3420>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x14796da20>
 block_module = 'segment_anything3_video.v1'
 block_class = 'SegmentAnything3VideoBlockV1', model_id = 'sam3video/sam3_final'
 
@@ -12514,8 +12514,8 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/workflows/test_video_blocks_weights_provider_headers.py:118: ModuleNotFoundError
 _ test_video_block_weights_load_sends_the_hosted_platform_headers[segment_anything3_video.v1_tensor-SegmentAnything3VideoBlockV1-sam3video/sam3_final] _
 
-platform_flags = <function platform_flags.<locals>.set_flags at 0x148c0f880>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x147381ef0>
+platform_flags = <function platform_flags.<locals>.set_flags at 0x147ff1bc0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1450b6a50>
 block_module = 'segment_anything3_video.v1_tensor'
 block_class = 'SegmentAnything3VideoBlockV1', model_id = 'sam3video/sam3_final'
 
@@ -12553,7 +12553,7 @@ E       ModuleNotFoundError: No module named 'roboflow_workflows'
 tests/unit_tests/workflows/test_video_blocks_weights_provider_headers.py:118: ModuleNotFoundError
 _ test_inline_run_succeeds_without_header_for_unencodable_workflow_id[\u6d4b\u8bd5] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x14884ad40>
+legacy_client = <function legacy_client.<locals>._make at 0x149035120>
 workflow_id = '测试'
 
     @pytest.mark.parametrize(
@@ -12581,7 +12581,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/workflows/test_workflow_id_header_encoding.py:33: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:55,220 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:51,051 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -12680,7 +12680,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 __ test_inline_run_succeeds_without_header_for_unencodable_workflow_id[a\nb] ___
 
-legacy_client = <function legacy_client.<locals>._make at 0x148c0c5e0>
+legacy_client = <function legacy_client.<locals>._make at 0x147ff2340>
 workflow_id = 'a\nb'
 
     @pytest.mark.parametrize(
@@ -12708,7 +12708,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/workflows/test_workflow_id_header_encoding.py:33: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:55,225 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:51,056 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -12807,7 +12807,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_inline_run_succeeds_without_header_for_unencodable_workflow_id[a\r\nX-Injected: 1] _
 
-legacy_client = <function legacy_client.<locals>._make at 0x1488499e0>
+legacy_client = <function legacy_client.<locals>._make at 0x1490349a0>
 workflow_id = 'a\r\nX-Injected: 1'
 
     @pytest.mark.parametrize(
@@ -12835,7 +12835,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/workflows/test_workflow_id_header_encoding.py:33: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:55,230 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:51,061 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -12934,7 +12934,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 _ test_inline_run_succeeds_without_header_for_unencodable_workflow_id[a\x7fb] __
 
-legacy_client = <function legacy_client.<locals>._make at 0x148c0ee80>
+legacy_client = <function legacy_client.<locals>._make at 0x1490363e0>
 workflow_id = 'a\x7fb'
 
     @pytest.mark.parametrize(
@@ -12962,7 +12962,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/workflows/test_workflow_id_header_encoding.py:33: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:55,235 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:51,066 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -13061,7 +13061,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 __ test_inline_run_succeeds_without_header_for_unencodable_workflow_id[ wf-1] __
 
-legacy_client = <function legacy_client.<locals>._make at 0x148849120>
+legacy_client = <function legacy_client.<locals>._make at 0x147ff0c20>
 workflow_id = ' wf-1'
 
     @pytest.mark.parametrize(
@@ -13089,7 +13089,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/workflows/test_workflow_id_header_encoding.py:33: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:55,240 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:51,070 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -13188,7 +13188,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 __ test_inline_run_succeeds_without_header_for_unencodable_workflow_id[wf-1 ] __
 
-legacy_client = <function legacy_client.<locals>._make at 0x148c0f6a0>
+legacy_client = <function legacy_client.<locals>._make at 0x1490376a0>
 workflow_id = 'wf-1 '
 
     @pytest.mark.parametrize(
@@ -13216,7 +13216,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/workflows/test_workflow_id_header_encoding.py:33: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:55,245 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:51,075 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -13315,7 +13315,7 @@ Traceback (most recent call last):
 LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 ____ test_inline_run_succeeds_without_header_for_unencodable_workflow_id[ ] ____
 
-legacy_client = <function legacy_client.<locals>._make at 0x148d5c860>
+legacy_client = <function legacy_client.<locals>._make at 0x149440680>
 workflow_id = ' '
 
     @pytest.mark.parametrize(
@@ -13343,7 +13343,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/workflows/test_workflow_id_header_encoding.py:33: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:55,249 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:51,080 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -13514,8 +13514,8 @@ inference_server/workflows/host.py:25: ModuleNotFoundError
 
 The above exception was the direct cause of the following exception:
 
-legacy_client = <function legacy_client.<locals>._make at 0x148849800>
-monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x146630de0>
+legacy_client = <function legacy_client.<locals>._make at 0x149226d40>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x147ae6820>
 
     def test_saved_run_succeeds_without_header_for_non_latin1_workflow_id(
         legacy_client, monkeypatch
@@ -13563,7 +13563,7 @@ E                   ImportError: import error in inference_server.workflows: No 
 ../../../imm-venv/lib/python3.13/site-packages/_pytest/monkeypatch.py:88: ImportError
 ____________ test_inline_run_keeps_header_for_encodable_workflow_id ____________
 
-legacy_client = <function legacy_client.<locals>._make at 0x148d5dc60>
+legacy_client = <function legacy_client.<locals>._make at 0x149440860>
 
     def test_inline_run_keeps_header_for_encodable_workflow_id(legacy_client):
         client = legacy_client(FakeGateway())
@@ -13584,7 +13584,7 @@ E        +  where 404 = <Response [404 Not Found]>.status_code
 
 tests/unit_tests/workflows/test_workflow_id_header_encoding.py:67: AssertionError
 ----------------------------- Captured stderr call -----------------------------
-2026-12-14 17:03:55,275 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
+2026-12-14 17:24:51,106 ERROR inference_server.legacy.errors: LookupError: workflows/run - VISIT  FOR FURTHER SUPPORT
 Traceback (most recent call last):
   File "<inference>/inference_server/inference_server/framework/model_stat.py", line 301, in _fetch_and_map
     meta = await asyncio.to_thread(fetch, **fetch_kwargs)
@@ -14038,4 +14038,4 @@ ERROR tests/unit_tests/usage/test_workflow_run_request_row_details.py::test_run_
 ERROR tests/unit_tests/usage/test_workflow_run_request_row_details.py::test_run_request_row_ignores_the_caller_service_name[no-identity-/infer/workflows/ws/wf]
 ERROR tests/unit_tests/usage/test_workflow_run_request_row_details.py::test_run_request_row_ignores_the_caller_service_name[no-identity-/workflows/run]
 ERROR tests/unit_tests/usage/test_workflow_run_request_row_details.py::test_run_request_row_ignores_the_caller_service_name[no-identity-/infer/workflows]
-108 failed, 12505 passed, 10 skipped, 7088 warnings, 96 errors in 176.12s (0:02:56)
+108 failed, 12505 passed, 10 skipped, 7088 warnings, 96 errors in 184.98s (0:03:04)

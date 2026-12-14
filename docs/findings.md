@@ -11,7 +11,7 @@ log. The API key is redacted from all of them.
 
 | # | Finding | Kind | Evidence |
 |---|---------|------|----------|
-| 1 | After racing loads, the model cap stays exceeded while the server is idle | Behavior that the docstring does not describe. Two options: document it, or trim when idle (prototype with unit tests). | 7 runs on the released image, A/B with the prototype |
+| 1 | After racing loads, the model cap stays exceeded while the server is idle | Behavior that the docstring does not describe. Two options: document it, or trim when idle (a fix with unit tests, open as a pull request). | 7 runs on the released image, A/B with the prototype |
 | 2 | Process RSS grows under model churn | Operational risk, with a measured mitigation | `model_churn`, `churn_allocator` |
 
 The other checks pass and confirm documented behavior. See
@@ -34,7 +34,7 @@ harness then reads the loaded models for 25 s more, with no traffic.
 | Image | Runs | Result | Served (of 190) | `SERVER_BUSY` 503 | Evictions |
 |---|---|---|---|---|---|
 | Released `cpu-0.4.4-1.10.1` | 7 | 3 models in 7 of 7 runs, for 47–54 s up to the end of the run, so also for all of the last 25 s with no traffic | 183–190 | 0–7 | 5–17 (in the 3 A/B runs) |
-| Released image with option A mounted | 3 | 2 models at the end in 3 of 3 runs (peak 2) | 160–162 | 28–30 | 85–89 |
+| Released image with option A mounted | 3 | 2 models at the end in 3 of 3 runs; never above the cap after the traffic ended | 161–168 | 22–29 | 61–71 |
 
 Evidence: [`evidence/ab-released/`](../evidence/ab-released) (3 runs),
 [`evidence/clean/`](../evidence/clean) (1 run),
@@ -85,59 +85,62 @@ idle time ([`evidence/upstream-checks/repro-3-runs.txt`](../evidence/upstream-ch
 that the cap can stay exceeded by one model for each racing load, until the
 next load. This option has no runtime cost.
 
-**Option A: trim when the models become idle (prototype).**
+**Option A: trim when the models become idle.**
 [`patches/trim-model-cap-after-busy-requests.patch`](../patches/trim-model-cap-after-busy-requests.patch)
-adds 41 lines and removes 3 in `model_manager.py`, and adds two unit tests.
-When the post-load pass skips the trim, it records the model. When a
-request ends, the server retries the trim in a background thread, with the
-same `_evict_for_capacity` path. Without memory pressure, the retry evicts
-only models that are not busy, by the same rule as upstream: a model is busy
-when it has a request that started less than
-`INFERENCE_UNSERVED_MODEL_GRACE_S` ago.
+adds 47 lines and removes 3 in `model_manager.py`, and adds four unit tests.
+The same change is open upstream as a pull request.
 
-- `test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim` fails
-  on the code of `e81e9ea` with `assert 3 == 2`, and passes with the patch.
-  `test_deferred_trim_waits_while_every_resident_stays_busy` needs the new
-  `_deferred_trim_for` field, so on `e81e9ea` it fails with an
-  `AttributeError`. With the patch, both pass in 10 of 10 runs.
-- With the patch, all 168 tests in `test_model_manager.py` pass.
+- When the post-load pass skips the trim, it records the newest model that
+  it loaded. One retry pass trims down to the cap, so one record is enough.
+- When the last request of a model ends, the server retries the trim in a
+  background thread, with the same `_evict_for_capacity` path. That moment
+  is the first moment the model can become idle, so the retry does not run
+  at each request end.
+- Without memory pressure, the retry evicts only models that are not busy,
+  by the same rule as upstream: a model is busy when it has a request that
+  started less than `INFERENCE_UNSERVED_MODEL_GRACE_S` ago. Under memory
+  pressure, the retry can evict a busy model, as the existing pressure path
+  does.
+- A post-load pass does nothing after `shutdown()` starts. `shutdown()` sets
+  `_closed` before it reads the model list, and the pass reads `_closed`
+  under the same lock, so a trim cannot race with the unload loop of
+  `shutdown()`.
+- The retry runs where a request ends, in `_pending_request`. Its only
+  caller is `_process_async`, which the server gateway uses. It is also the
+  only code that makes a model busy.
+- The existing test `test_finished_load_reserves_no_slot_and_is_never_refused`
+  checks that a finished load is not refused and evicts nothing. It still
+  passes. It leaves `"b"` in `_loading_ids`, and the retry waits while a load
+  is in progress.
+
+Tests (logs in [`evidence/upstream-checks/`](../evidence/upstream-checks)):
+
+- The four new tests fail on the code of `e81e9ea`, and pass with the patch
+  in 10 of 10 runs. `test_cap_is_restored_when_busy_requests_end_after_a_skipped_trim`
+  fails there with `assert 3 == 2`. The other three need the new
+  `_deferred_trim_for` field or check the new rules.
+- With the patch, all 170 tests in `test_model_manager.py` pass.
 - The unit test suites of `inference_model_manager` and `inference_server`
-  give the same failures with and without the patch, on macOS in a local
-  environment: 3 WEBP decode tests in `inference_model_manager`, and 108
-  failures and 96 collection errors in `inference_server`.
-- Logs: [`evidence/upstream-checks/`](../evidence/upstream-checks).
+  give the same failures with and without the patch, apart from the four
+  new tests, on macOS in a local environment: 3 WEBP decode tests in
+  `inference_model_manager`, and 108 failures and 96 collection errors in
+  `inference_server`.
 
 **Cost of option A.** When 3 models are active and the cap is 2, the cap now
 holds, so the third model must reload:
 
-- 27–28 of 80 `yolov8s` requests get the `SERVER_BUSY` 503 that `load()`
-  raises (as `ModelCapacityExhaustedError`) when the cap is full and every
-  other model is busy. On the released image: 1–5 of 80 in the A/B runs.
-- The evictions increase from 5–17 to 85–89 for each run. On a GPU, each
+- 22–29 of 190 requests get the `SERVER_BUSY` 503 that `load()` raises (as
+  `ModelCapacityExhaustedError`) when the cap is full and every other model
+  is busy. On the released image: 0–7. Most are `yolov8s` requests: 14–20
+  of 80, against 1–5 of 80 in the A/B runs on the released image.
+- The evictions increase from 5–17 to 61–71 for each run. On a GPU, each
   reload costs more than on this CPU test.
-- The p50 latency of `yolov11n` increases from about 0.1 s to about 0.38 s.
+- The p50 latency of `yolov11n` increases from about 0.1 s to about 0.42 s.
 
 In this scenario, the released server serves more requests because it keeps
-a model above the cap.
-
-**Known limits of the prototype.**
-
-- The existing test `test_finished_load_reserves_no_slot_and_is_never_refused`
-  passes with the patch only because it leaves `"b"` in `_loading_ids`, and
-  the retry waits while a load is in progress. Without that line, the retry
-  trims to the cap after the requests end. If the last assertion of that
-  test is the intended behavior, option A conflicts with it, and option B is
-  the answer.
-- The patch records one model. A second skipped pass replaces the first.
-- Each request end while the server is still over the cap and busy can
-  start one short trim thread.
-- The retry runs where a request ends in `_process_async`. That is the only
-  caller of `_pending_request`, so it is also the only path that makes a
-  model busy. The server gateway uses this path.
-- A trim thread that starts just before `shutdown()` can race with the unload
-  loop of `shutdown()`. The unload then logs a warning.
-- Under memory pressure, the retry can evict a busy model, as the existing
-  pressure path does.
+a model above the cap. In one of the 3 runs with the patch, 3 models stayed
+loaded for 20 s while all of them were busy, which is intended. In no run
+did the server stay above the cap after the traffic ended.
 
 ## 2. Process RSS grows under model churn
 

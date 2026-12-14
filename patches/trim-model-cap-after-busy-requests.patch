@@ -1,32 +1,44 @@
 diff --git a/inference_model_manager/inference_model_manager/model_manager.py b/inference_model_manager/inference_model_manager/model_manager.py
-index 72fb9d2..472053f 100644
+index 72fb9d2..98249e3 100644
 --- a/inference_model_manager/inference_model_manager/model_manager.py
 +++ b/inference_model_manager/inference_model_manager/model_manager.py
-@@ -272,6 +272,9 @@ class ModelManager:
+@@ -272,6 +272,10 @@ class ModelManager:
          # Set by shutdown() before draining — closes admission so nothing new
          # is queued while in-flight work finishes.
          self._closed = False
-+        # The model whose post-load pass could not trim to the cap because
-+        # every candidate was busy. The end of a request retries that trim.
++        # The newest model whose post-load pass could not trim to the cap
++        # because every candidate was busy. When the last request of a model
++        # ends, a retry trims to the cap in one pass.
 +        self._deferred_trim_for: Optional[str] = None
  
          self._inflight_loop: Optional[asyncio.AbstractEventLoop] = None
          self._inflight_semaphores: Dict[str, asyncio.Semaphore] = {}
-@@ -548,9 +551,10 @@ class ModelManager:
+@@ -548,9 +552,11 @@ class ModelManager:
  
          Returns None if nothing needs to be evicted this pass, or if a
          finished load of ``incoming`` cannot trim because every candidate
 -        is busy, otherwise the list of (model_id, backend, stream pipeline or
 -        None) triples already popped from ``_backends`` and
 -        ``_stream_pipelines`` (empty if every other model is pinned).
-+        is busy (the end of the next request retries that trim), otherwise
++        is busy (the end of the last request of a model retries that trim),
++        or if a finished load runs after ``shutdown()`` starts, otherwise
 +        the list of (model_id, backend, stream pipeline or None) triples
 +        already popped from ``_backends`` and ``_stream_pipelines`` (empty if
 +        every other model is pinned).
  
          Raises:
              ModelCapacityExhaustedError: If ``incoming`` is still loading,
-@@ -587,6 +591,7 @@ class ModelManager:
+@@ -558,6 +564,9 @@ class ModelManager:
+                 candidate is busy.
+         """
+         with self._lifecycle_lock:
++            if load_finished and self._closed:
++                # shutdown() unloads every model, and a pop here races with it.
++                return None
+             max_active = cfg.INFERENCE_MAX_ACTIVE_MODELS
+             incoming_slots = 0 if load_finished else 1
+             total_reserved = len(self._backends) + incoming_slots
+@@ -587,6 +596,7 @@ class ModelManager:
              idle = [c for c in pool if c[1] not in busy]
              if not idle and pool and not pressure:
                  if load_finished:
@@ -34,11 +46,14 @@ index 72fb9d2..472053f 100644
                      return None
                  raise ModelCapacityExhaustedError(
                      f"Cannot load '{incoming}': INFERENCE_MAX_ACTIVE_MODELS="
-@@ -657,6 +662,39 @@ class ModelManager:
+@@ -655,8 +665,42 @@ class ModelManager:
+             with self._lifecycle_lock:
+                 started = self._pending_requests[model_id]
                  del started[token]
++                trim_for = None
                  if not started:
                      del self._pending_requests[model_id]
-+                trim_for = self._claim_deferred_trim()
++                    trim_for = self._claim_deferred_trim()
 +            if trim_for is not None:
 +                threading.Thread(
 +                    target=self._run_deferred_trim,
@@ -50,9 +65,9 @@ index 72fb9d2..472053f 100644
 +    def _claim_deferred_trim(self) -> Optional[str]:
 +        """Claim the trim that a post-load pass skipped, once it can run.
 +
-+        A finished load does not evict a busy model. The end of a request is
-+        the first moment a resident can become idle, so it retries the trim.
-+        The caller holds the lifecycle lock.
++        A finished load does not evict a busy model. The end of the last
++        request of a model is the first moment that model can become idle, so
++        it retries the trim. The caller holds the lifecycle lock.
 +
 +        Returns:
 +            The model the skipped pass loaded, or None if no trim is due.
@@ -75,7 +90,7 @@ index 72fb9d2..472053f 100644
      def _admit(
          self, model_id: str, queued: bool = False
 diff --git a/inference_model_manager/tests/unit_tests/test_model_manager.py b/inference_model_manager/tests/unit_tests/test_model_manager.py
-index 4dadca0..f131759 100644
+index 4dadca0..3f9bb37 100644
 --- a/inference_model_manager/tests/unit_tests/test_model_manager.py
 +++ b/inference_model_manager/tests/unit_tests/test_model_manager.py
 @@ -6,9 +6,11 @@ Uses mock backends — no real models, no GPU, no torch. Fast.
@@ -103,7 +118,7 @@ index 4dadca0..f131759 100644
  async def _until_pending(manager: ModelManager, expected: Dict[str, int]) -> None:
      while _pending_counts(manager) != expected:
          await asyncio.sleep(0)
-@@ -2644,6 +2652,88 @@ class TestCapacityChurn:
+@@ -2644,6 +2652,136 @@ class TestCapacityChurn:
          assert len(after) == 2
          assert "c" in after
  
@@ -188,6 +203,54 @@ index 4dadca0..f131759 100644
 +        assert while_busy == {"a", "b", "c"}
 +        assert len(after) == 2
 +        assert "c" in after
++
++    def test_deferred_trim_runs_only_when_the_last_request_of_a_model_ends(
++        self, monkeypatch
++    ):
++        import inference_model_manager.configuration as cfg
++
++        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 3)
++        mm = ModelManager()
++        _patch_create_backend(mm, {})
++        for model_id in ("a", "b", "c"):
++            mm.load(model_id, api_key="")
++        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
++        retries: list = []
++        monkeypatch.setattr(mm, "_run_deferred_trim", retries.append)
++        mm._deferred_trim_for = "c"
++        first, second = contextlib.ExitStack(), contextlib.ExitStack()
++        try:
++            first.enter_context(mm._pending_request("a"))
++            second.enter_context(mm._pending_request("a"))
++            first.close()
++            after_first = list(retries)
++            second.close()
++            _wait_until(lambda: len(retries) == 1)
++        finally:
++            first.close()
++            second.close()
++            mm.shutdown()
++
++        assert after_first == []
++        assert retries == ["c"]
++
++    def test_finished_load_does_not_trim_after_shutdown_starts(self, monkeypatch):
++        import inference_model_manager.configuration as cfg
++
++        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 3)
++        mm = ModelManager()
++        _patch_create_backend(mm, {})
++        for model_id in ("a", "b", "c"):
++            mm.load(model_id, api_key="")
++        monkeypatch.setattr(cfg, "INFERENCE_MAX_ACTIVE_MODELS", 2)
++        mm._closed = True
++        try:
++            mm._run_deferred_trim("c")
++            after = set(mm.loaded_models)
++        finally:
++            mm.shutdown()
++
++        assert after == {"a", "b", "c"}
 +
      @pytest.mark.parametrize("pressure", [False, True])
      def test_idle_unserved_model_is_evicted_before_a_busy_one(

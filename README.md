@@ -22,9 +22,9 @@ Against `cpu-0.4.4-1.10.1` on a Mac M4 Pro (details in
    idle.** With a cap of 2, 3 models stayed loaded after the traffic ended,
    in 7 of 7 runs. Exceeding the cap while models are busy is intended. Staying
    above it when they are idle is not described. The findings give two
-   options: document it, or trim when idle. A prototype of the second, with
-   two unit tests, is in `patches/`. It held the cap in 3 of 3 runs, at the
-   cost of more 503s and reloads.
+   options: document it, or trim when idle. A fix for the second, with
+   four unit tests, is in `patches/` and open upstream as a pull request. It
+   held the cap in 3 of 3 runs, at the cost of more 503s and reloads.
 2. **RSS grows under model churn.** In 6 minutes of churn, RSS grew by
    402–430 MB with the defaults and by 142–148 MB with `MALLOC_ARENA_MAX=2`
    (two runs). With the same load and no churn, RSS is flat.
@@ -72,7 +72,7 @@ Use `--image` to test another tag.
 To test a fix in the released image, mount the patched module read-only:
 
 ```bash
-.venv/bin/python -m lab.run load_during_traffic --repeat 3 --mount patches/model_manager.v2.py:/app/inference_model_manager/inference_model_manager/model_manager.py
+.venv/bin/python -m lab.run load_during_traffic --repeat 3 --mount patches/model_manager.py:/app/inference_model_manager/inference_model_manager/model_manager.py
 ```
 
 Each run also saves the full server log (redacted, with timestamps) next to
@@ -114,8 +114,8 @@ Not done yet: the design also lists "no eviction of a busy model" and
 ## Results
 
 See [docs/findings.md](docs/findings.md). The `repro/` folder has a short
-script for the model cap finding. `patches/` has the prototype of option A:
-the patch with its two unit tests, and the patched `model_manager.py` that
+script for the model cap finding. `patches/` has the fix for option A:
+the patch with its four unit tests, and the patched `model_manager.py` that
 the A/B runs mount.
 
 ## Design

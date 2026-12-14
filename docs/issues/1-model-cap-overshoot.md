@@ -1,4 +1,7 @@
-<!-- Draft for roboflow/inference. Title: -->
+<!-- The text of the issue as posted to roboflow/inference. After that, the
+fix changed: it retries only when the last request of a model ends, and it
+does not trim after shutdown() starts. docs/findings.md has the current
+numbers. Title: -->
 # inference_model_manager: after a skipped post-load trim, the model cap stays exceeded while the server is idle
 
 ## What happens
