@@ -91,4 +91,9 @@ Known limits of the prototype:
 
 I can open a PR for either option.
 
-Harness, logs, and the patch: <link to the harness repository>
+Harness, logs, and the patch: https://github.com/jayantbansal21/inference-overload-lab
+
+- Full write-up: https://github.com/jayantbansal21/inference-overload-lab/blob/main/docs/findings.md
+- Run logs and JSON: https://github.com/jayantbansal21/inference-overload-lab/tree/main/evidence
+- Prototype patch: https://github.com/jayantbansal21/inference-overload-lab/blob/main/patches/trim-model-cap-after-busy-requests.patch
+- Repro script: https://github.com/jayantbansal21/inference-overload-lab/blob/main/repro/over_cap_after_concurrent_loads.py
